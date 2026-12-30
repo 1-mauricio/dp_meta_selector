@@ -1,5 +1,5 @@
 {
-  "gbm13_1": {
+  "gbm15": {
     "parameters": {
       "categorical_features": "warn",
       "early_stopping": "auto",

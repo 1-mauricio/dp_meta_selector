@@ -1,7 +1,7 @@
 {
   "selector": "gbm_residual_fallback",
   "tau": 0.02,
-  "source_manifest_sha256": "297a5c79d1172fbc6ff8263065cfe8f5f73222b989208eff1b063b4ad5be77fd",
+  "source_manifest_sha256": "98a4051c175b115aeac53acc87efe4423f052e87a80da19fb7d65dd97d4f9fe4",
   "source_conditions_sha256": "57989a20894485ecbf7128b3cd07a959a8edcd37888140a7e6972b9b73e1c73f",
   "source_split_seed": 20260917,
   "repeats": 3,

@@ -29,7 +29,7 @@ def where_it_wins(man,conditions,pred):
     mm=m.loc[r.dataset_id];n,d,c=mm.n_instances.values,mm.n_encoded_features.values,mm.n_classes.values
     r['n']=pd.cut(n,[0,500,2000,10000,1e9],labels=['≤500','501–2k','2k–10k','>10k'])
     r['eps']=r.epsilon
-    r['ratio']=pd.cut(n*r.epsilon.values/(d+1),[0,10,100,1000,1e12],labels=['<10','10–100','100–1k','>1k'])
+    r['ratio']=pd.cut(n*r.epsilon.values/d,[0,10,100,1000,1e12],labels=['<10','10–100','100–1k','>1k'])
     nom=mm.n_nominal_features.values;feat=mm.n_features.values
     r['tipo']=np.where(nom==feat,'só nominais',np.where(nom==0,'só numéricos','mistos'))
     r['classes']=pd.cut(c,[1,2,5,1000],labels=['2','3–5','>5'])
@@ -74,7 +74,7 @@ def figures(combined,external,strata,dev):
     fig,ax=plt.subplots(figsize=(8,4.5));ax.errorbar(range(len(eps)),100*eps.gain,yerr=[100*(eps.gain-eps.ci_low),100*(eps.ci_high-eps.gain)],fmt='o-',color='#196987',capsize=3)
     ax.set_xticks(range(len(eps)),[f'{e:g}' for e in eps.epsilon]);ax.axhline(0,color='gray',lw=1);ax.set_xlabel('ε');ax.set_ylabel('Ganho vs b8u (p.p.; IC95%)');ax.set_title('Novas famílias combinadas — descritivo');save(fig,'gains_by_epsilon')
     fig,axes=plt.subplots(3,2,figsize=(14,15))
-    titles={'eps':'ε','n':'Tamanho n','ratio':'n × ε / (p + 1)','tipo':'Tipo de atributo','classes':'Número de classes','acaso':'Proximidade ao acaso'}
+    titles={'eps':'ε','n':'Tamanho n','ratio':'n × ε / p','tipo':'Tipo de atributo','classes':'Número de classes','acaso':'Proximidade ao acaso'}
     for ax,(factor,title) in zip(axes.flat,titles.items()):
         a=dev[dev.estrato.eq(factor)];b=strata[strata.estrato.eq(factor)]
         levels=list(dict.fromkeys([*a.nivel.astype(str),*b.nivel.astype(str)]))
@@ -154,7 +154,7 @@ def report(man,combined,external,strata,dev,coverage):
     lines += ['## Caudas',f"Combinada: perda >1 p.p. em {100*t['fraction_loss_gt_1pp']:.2f}% das condições dataset–ε (IC95% [{100*t['fraction_ci95'][0]:.2f}; {100*t['fraction_ci95'][1]:.2f}]%). CVaR90 da perda assinada: {100*t['cvar90_loss']:.3f} p.p. (IC95% [{100*t['cvar90_ci95'][0]:.3f}; {100*t['cvar90_ci95'][1]:.3f}]). Perda = BA b8u − BA seletor; média das maiores max(1, floor(0,1 × N)) perdas. IC por bootstrap de famílias; restrição descritiva, sem teste adicional.",
         'Caudas e quatro secundários das externas somente: `analysis/externals_only/analysis.json`.',
         '## Onde ganha — descritivo',
-        'Mesmos cortes, lógica, peso familiar, 5.000 reamostragens e semente 20261112 de `experiments/where_it_wins.py`: ε; n (≤500, 501–2k, 2k–10k, >10k); n×ε/(d+1) (<10, 10–100, 100–1k, >1k); atributos; classes; proximidade ao acaso (BA média do melhor portfólio limpo − 1/k ≤0,02). A tabela externa aqui usa todas as novas famílias combinadas. Comparação com `results/development-strata/gain_by_stratum.csv`; desenvolvimento é LODO e externo é transferência dos modelos finais congelados.',
+        'Mesmos cortes, lógica, peso familiar, 5.000 reamostragens e semente 20261112 de `experiments/where_it_wins.py`: ε; n (≤500, 501–2k, 2k–10k, >10k); n×ε/d (<10, 10–100, 100–1k, >1k); atributos; classes; proximidade ao acaso (BA média do melhor portfólio limpo − 1/k ≤0,02). A tabela externa aqui usa todas as novas famílias combinadas. Comparação com `results/development-strata/gain_by_stratum.csv`; desenvolvimento é LODO e externo é transferência dos modelos finais congelados.',
         '| Estrato | Nível | Desenvolvimento (p.p.) | Novas combinadas (p.p.) | Famílias novas |','|---|---|---:|---:|---:|']
     for x in dev.merge(strata,on=['estrato','nivel'],how='outer',suffixes=('_dev','_external')).itertuples():
         lines.append(f'| {x.estrato} | {x.nivel} | {x.ganho_pp_dev:.2f} | {x.ganho_pp_external:.2f} | {x.familias_external:g} |')

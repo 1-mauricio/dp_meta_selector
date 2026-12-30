@@ -1,4 +1,4 @@
-"""Resumable 5-fold semantic-family learning curves: RF-12 and GBM-13."""
+"""Resumable 5-fold semantic-family learning curves: RF-12 and GBM-15."""
 import os
 for name in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS'):
     os.environ[name]='1'
@@ -31,7 +31,7 @@ def main():
             for draw in range(2 if fraction<1 else 1):
                 keep=np.random.default_rng(1000*fold+draw).choice(families,max(5,round(fraction*len(families))),replace=False)
                 tr_mask=a.family_id.isin(keep).to_numpy();train=a[tr_mask];fixed=sel.best_fixed(train)
-                for modelname in ('RF-12','GBM residual + fallback GBM-13'):
+                for modelname in ('RF-12','GBM residual + fallback GBM-15'):
                     checkpoint=args.output/f'{fold}_{fraction}_{draw}_{modelname[:2]}.csv'
                     if checkpoint.exists():continue
                     with threadpool_limits(limits=1):

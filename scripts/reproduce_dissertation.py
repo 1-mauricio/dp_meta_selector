@@ -7,7 +7,7 @@ from pathlib import Path
 OUT=Path('results/dissertation');FIG=Path('figures/dissertation')
 OUT.mkdir(parents=True,exist_ok=True);FIG.mkdir(parents=True,exist_ok=True)
 os.environ['MPLCONFIGDIR']=str((OUT/'cache/matplotlib').resolve());os.environ['XDG_CACHE_HOME']=str((OUT/'cache').resolve())
-import argparse,subprocess,sys
+import argparse,gzip,shutil,subprocess,sys
 from dpmeta import dissertation_selector as sel
 from scripts import analyze_dissertation_extras as x
 from scripts import regen_tied_winner_figures as tw
@@ -18,14 +18,17 @@ LABELS={sel.NB8U:'Laplace · NB b8u','softmax__dp_sgd_clip2_lamrule':'DP-SGD · 
         'softmax__dp_sgd_clip2_lam0003':'DP-SGD · Softmax (λ=0,0003)'}
 x.SHORT.update(LABELS);tw.PT.update(LABELS);tw.x.SHORT.update(LABELS)
 
-def log(step):
-    with Path('../mestrado-papers/V5_1_CHANGELOG.md').open('a') as f:f.write('\n- Etapa 1: concluído `'+step+'` pelo gerador isolado final.\n')
-
 def run(name):subprocess.run([sys.executable,'scripts/'+name+'.py'],check=True)
 
+def unpack():
+    for path in (CONDITIONS,'results/portfolio-984-current-slim/conditions.csv'):
+        if not Path(path).exists():
+            with gzip.open(path+'.gz') as src,open(path,'wb') as dst:shutil.copyfileobj(src,dst)
+
 def main():
+    unpack()
     parser=argparse.ArgumentParser();parser.add_argument('--stage',default='all');args=parser.parse_args()
-    stages=['extras','modes','tables','learning','publication','documents','build','validate'] if args.stage=='all' else [args.stage]
+    stages=['extras','modes','tables','learning','publication','complementary','validate'] if args.stage=='all' else [args.stage]
     for stage in stages:
         flag=OUT/(stage+'.done')
         if flag.exists():print('REUSE',stage,flush=True);continue
@@ -48,12 +51,10 @@ def main():
             run('analyze_learning_curve');run('analyze_epsilon_strategy')
         elif stage=='publication':
             a.publication(CONDITIONS,MANIFEST,OUT,FIG,LODO);run('finalize_dissertation')
-        elif stage=='documents':
-            run('rewrite_documents')
-            from scripts.finalize_dissertation import numbers
-            numbers()
-        elif stage=='build':run('build_and_check')
+        elif stage=='complementary':
+            for name in ['complementary_analyses','external_sensitivity','gain_cutouts']:run(name)
+            subprocess.run([sys.executable,'experiments/where_it_wins.py'],check=True)
         elif stage=='validate':run('validate_dissertation')
         else:raise ValueError(stage)
-        flag.write_text('complete\n');log(stage)
+        flag.write_text('complete\n')
 if __name__=='__main__':main()

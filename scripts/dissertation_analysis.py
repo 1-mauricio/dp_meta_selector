@@ -109,7 +109,8 @@ def base(conditions,manifest,output,lodo):
     r=a.pivot_table(index='dataset_id',columns='pipeline',values='portfolio_regret')
     chi,p=friedmanchisquare(*[r[col] for col in r])
     # Both descriptive dataset and inferential family ranks are reported explicitly.
-    rf=a.groupby(['family_id','pipeline']).portfolio_regret.mean().unstack()
+    # Dez casas: empates exatos não dependem do ponto flutuante.
+    rf=a.groupby(['family_id','pipeline']).portfolio_regret.mean().unstack().round(10)
     chif,pf=friedmanchisquare(*[rf[col] for col in rf]);n,k=rf.shape
     cd=studentized_range.ppf(.95,k,np.inf)/np.sqrt(2)*np.sqrt(k*(k+1)/(6*n))
     ranked=rf.rank(axis=1).mean()

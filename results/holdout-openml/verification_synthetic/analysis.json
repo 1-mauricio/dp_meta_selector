@@ -86,5 +86,5 @@
   "bootstrap_seed": 20261111,
   "secondary_test": "paired family sign-flip, two-sided, 50000 draws; Holm across exactly four",
   "selector_recommendations_public_only": true,
-  "recommendation_frequency": "{('rf12', 'categorical_naive_bayes__laplace_histograms'): 1.0, ('gbm13', 'categorical_naive_bayes__laplace_histograms'): 1.0, ('gbm13_1', 'categorical_naive_bayes__laplace_histograms'): 1.0}"
+  "recommendation_frequency": "{('rf12', 'categorical_naive_bayes__laplace_histograms'): 1.0, ('gbm13', 'categorical_naive_bayes__laplace_histograms'): 1.0, ('gbm15', 'categorical_naive_bayes__laplace_histograms'): 1.0}"
 }

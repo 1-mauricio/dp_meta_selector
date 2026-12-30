@@ -49,8 +49,8 @@ def main():
     oldhold=json.loads(Path('results/openml-holdout-41/summary.json').read_text())
     rows=[]
     def metric(key,oldvalue,newvalue,source,ci=None,note=''):
-        rows.append(dict(metrica=key,RF-12=oldvalue,GBM-13=newvalue,IC95_gbm13='' if ci is None else
-                         '['+fmt(ci[0])+'; '+fmt(ci[1])+']',fonte_gbm13=source,nota=note))
+        rows.append({'metrica':key,'RF-12':oldvalue,'GBM-13':newvalue,'IC95_gbm13':'' if ci is None else
+                     '['+fmt(ci[0])+'; '+fmt(ci[1])+']','fonte_gbm13':source,'nota':note})
     for key,ov,nv in [('datasets',984,s['datasets']),('opções',12,s['options']),('avaliações',283392,s['evaluations']),
           ('condições dataset–epsilon',7872,s['conditions']),('famílias na validação principal',984,s['families']),
           ('falhas',0,11),('repetições',3,3),('orçamentos',8,8)]:

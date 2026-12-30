@@ -1,0 +1,63 @@
+{
+  "description": "Sensibilidades exploratórias pós-hoc. ICs condicionais aos agrupamentos supostos; sem inferência confirmatória nova. Uploader não prova origem comum nem caráter sintético. Exclusão por uploader não equivale a excluir todos os sintéticos.",
+  "seed": 20261113,
+  "bootstrap_samples": 20000,
+  "uploader_count": 10,
+  "primary_recomputed": {
+    "n": 31,
+    "mean_pp": 0.28261702331966404,
+    "ci95_percentile_pp": [
+      -0.026821188349757587,
+      0.717499035391825
+    ]
+  },
+  "exclude_uploader": {
+    "n": 21,
+    "mean_pp": 0.12521181637372783,
+    "ci95_percentile_pp": [
+      -0.11866796133879207,
+      0.4445031572809522
+    ]
+  },
+  "collapse_uploader": {
+    "n": 22,
+    "mean_pp": 0.14739164098883703,
+    "ci95_percentile_pp": [
+      -0.09147583284553573,
+      0.44987889186224383
+    ]
+  },
+  "leave_one_out": {
+    "676_cases_of_pharyngitis_in_children": 0.289031082557654,
+    "alzheimer_s_disease_dataset": 0.1129881352282626,
+    "car_price_classification_ready_data": 0.2920375907636529,
+    "classification_of_human_poses_keypoints": 0.32131318989219315,
+    "cyber_threat_detection": 0.3110716156776644,
+    "dataset_of_formalin_tofu_aroma": 0.2920375907636528,
+    "dnd_stats": 0.2920375907636528,
+    "fictional_character_battle_outcome_prediction": 0.2920375907636528,
+    "hr_dataset_classif": 0.29081047313707864,
+    "klasifikasi_tingkat_kemiskinan_seseorang": 0.2920375907636528,
+    "land_mines": 0.2920375907636528,
+    "lidardataframes": 0.29070212067818274,
+    "lone_dataset": 0.2920375907636528,
+    "marketing_income": 0.2107826374011558,
+    "mobile_usage_and_addiction_habits_2026": 0.2850333741696611,
+    "national_poll_on_healthy_aging_npha": 0.2920375907636528,
+    "novasia_property_listing_dedup_synthetic": 0.3012968500229122,
+    "predict_conversion_in_digital_marketing_dataset": 0.2720739027834818,
+    "predict_customer_purchase_behavior_dataset": 0.2920375907636528,
+    "predict_online_course_engagement_dataset": 0.2920375907636528,
+    "predict_online_gaming_behavior_dataset": 0.2920375907636528,
+    "predict_pet_adoption_status_dataset": 0.2920375907636528,
+    "predict_smart_home_device_efficiency_dataset": 0.2920375907636528,
+    "predicting_hiring_decisions_in_recruitment_data": 0.2920375907636528,
+    "predicting_manufacturing_defects_dataset": 0.2866614149771707,
+    "raisin": 0.2920375907636528,
+    "rice_cammeo_and_osmancik": 0.2920375907636528,
+    "sayopillow": 0.2920375907636528,
+    "stress_lysis": 0.2920375907636528,
+    "student_placement_preparation_dataset": 0.2920375907636528,
+    "turkish_music_emotion": 0.240648701874764
+  }
+}
