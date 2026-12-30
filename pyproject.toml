@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "dp-meta-selector"
 version = "0.1.0"
 description = "Privacy-aware differential privacy mechanism selector framework"
-requires-python = ">=3.10"
+requires-python = ">=3.10,<3.12"
 dependencies = [
   "numpy==1.26.4",
   "pandas==2.2.2",

@@ -11,7 +11,7 @@ mm = m.loc[r.dataset_id]
 n, d, k = mm.n_instances.values, mm.n_encoded_features.values, mm.n_classes.values
 r["n"] = pd.cut(n, [0, 500, 2000, 10000, 1e9], labels=["≤500", "501–2k", "2k–10k", ">10k"])
 r["eps"] = r.epsilon
-r["ratio"] = pd.cut(n * r.epsilon.values / (d + 1), [0, 10, 100, 1000, 1e12], labels=["<10", "10–100", "100–1k", ">1k"])
+r["ratio"] = pd.cut(n * r.epsilon.values / d, [0, 10, 100, 1000, 1e12], labels=["<10", "10–100", "100–1k", ">1k"])
 nom = mm.n_nominal_features.values; feat = mm.n_features.values
 r["tipo"] = np.where(nom == feat, "só nominais", np.where(nom == 0, "só numéricos", "mistos"))
 r["classes"] = pd.cut(k, [1, 2, 5, 1000], labels=["2", "3–5", ">5"])
@@ -21,7 +21,7 @@ r["acaso"] = np.where([cl.loc[(x, e)] for x, e in zip(r.dataset_id, r.epsilon)] 
 rng = np.random.default_rng(20261112); rows = []
 for s in ["eps", "n", "ratio", "tipo", "classes", "acaso"]:
     for lv, x in r.groupby(s, observed=True):
-        f = x.groupby("fam").g.mean().values
+        f = x.groupby("fam", dropna=False).g.mean().values
         bs = [f[rng.integers(0, len(f), len(f))].mean() for _ in range(5000)]
         cc = x.groupby(["dataset_id", "epsilon"]).g.mean()
         rows.append(dict(estrato=s, nivel=str(lv), condicoes=len(cc), familias=len(f), ganho_pp=100 * f.mean(),

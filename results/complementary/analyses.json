@@ -1,0 +1,112 @@
+{
+  "descricao": "Exploratório e pós-hoc. Peso igual por família; IC95% percentil por bootstrap de famílias.",
+  "semente": 20261221,
+  "reamostragens": 20000,
+  "concentracao_interna": {
+    "positivas": 206,
+    "nulas": 403,
+    "negativas": 58,
+    "parcela_10pct_maiores": 0.8190570415930694
+  },
+  "melhor_fixa_no_treino": {
+    "softmax__dp_sgd_clip2_lam0003": 667
+  },
+  "retorno_e_limiar_aninhados": {
+    "n": 667,
+    "media_pp": 1.501149464568698,
+    "ic95_pp": [
+      1.1756695570009121,
+      1.8546007230984156
+    ],
+    "escolhas": {
+      "('categorical_naive_bayes__laplace_histograms_b8u', 0.005)": 1,
+      "('categorical_naive_bayes__laplace_histograms_b8u', 0.01)": 666
+    }
+  },
+  "otimismo_retorno_e_limiar_pp": 0.027853336756672842,
+  "oraculo": {
+    "oracle_mean3_optimistic": [
+      5.45492538542904,
+      5.033950824737119,
+      5.8889470470704
+    ],
+    "train1_eval2": [
+      1.2972147442578301,
+      0.90226455106366,
+      1.70533266462747
+    ],
+    "train2_eval1": [
+      1.80702148603875,
+      1.39975307155276,
+      2.2308188658934602
+    ]
+  },
+  "fracao_do_oraculo": {
+    "oracle_mean3_optimistic": 0.2614151247254581,
+    "train1_eval2": 1.0992782855053433,
+    "train2_eval1": 0.7891439094761382
+  },
+  "privilegiado_menos_publico": {
+    "n": 667,
+    "media_pp": 0.09587151708408843,
+    "ic95_pp": [
+      -0.02697505049580482,
+      0.23077926997332945
+    ]
+  },
+  "custo_10pct_de_eps2_pp": {
+    "regret_publico_pp": {
+      "1.0": 14.592305312929046,
+      "2.0": 12.389743170340333
+    },
+    "interpolacao_log": 0.33479625917844175
+  },
+  "regra_externa": {
+    "R1": {
+      "limiar_log10": 2.3,
+      "regra_menos_nbc": {
+        "n": 31,
+        "media_pp": -0.3303918535567497,
+        "ic95_pp": [
+          -0.89416149306742,
+          0.22857693164626652
+        ]
+      },
+      "seletor_menos_regra": {
+        "n": 31,
+        "media_pp": 0.6130088768764127,
+        "ic95_pp": [
+          0.15357289039724878,
+          1.110340834455812
+        ]
+      }
+    },
+    "R1+nom": {
+      "limiar_log10": 2.4,
+      "regra_menos_nbc": {
+        "n": 31,
+        "media_pp": -0.2054673115367517,
+        "ic95_pp": [
+          -0.8235987027940656,
+          0.41605926402768856
+        ]
+      },
+      "seletor_menos_regra": {
+        "n": 31,
+        "media_pp": 0.4880843348564147,
+        "ic95_pp": [
+          0.027777368356289935,
+          1.0124467386530829
+        ]
+      }
+    }
+  },
+  "queda_interno_externo": {
+    "familias_internas": 449,
+    "media_pp": 1.2626503373421054,
+    "ic95_pp": [
+      0.6889260428468592,
+      1.7904846007277733
+    ]
+  }
+}

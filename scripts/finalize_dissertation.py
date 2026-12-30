@@ -83,15 +83,15 @@ def reconcile():
             if convention=='all_667_groups':g.fam=g.fam.fillna('')
             by=g.groupby('fam')[['gain','oldgain']].mean();ci=mean_ci(by.gain)
             rows.append(dict(portfolio=name,convention=convention,families=len(by),vs_b8u=ci['mean'],ci_low=ci['ci_low'],ci_high=ci['ci_high'],vs_old_nb=by.oldgain.mean(),loss_gt_1pp=(g.gain<-.01).mean(),cvar90_loss=-np.sort(g.gain)[:len(g)//10].mean()))
-    pd.DataFrame(rows).to_csv(OUT/'lodo_portfolio_comparison.csv',index=False)
+    if len(rows)==10:pd.DataFrame(rows).to_csv(OUT/'lodo_portfolio_comparison.csv',index=False)  # exige os LODOs históricos
     shares=a.pivot(index=['dataset_id','epsilon'],columns='pipeline',values='private_ba');wins=shares.sub(shares.max(axis=1),axis=0).abs().lt(1e-12);rows=[]
-    for method,col in [('final','selector_pipeline'),('b8u','best_fixed_pipeline')]:
+    for method,col in [('GBM-15','selector_pipeline'),('b8u','best_fixed_pipeline')]:
         pp=p.set_index(['dataset_id','epsilon']).reindex(shares.index)[col];unique=wins.sum(axis=1).eq(1)
         hit=np.array([wins.loc[idx,q] for idx,q in pp.items()])
         rows.append(dict(run=method,true_unique_winner=(hit&unique).mean(),tie_inclusive=hit.mean(),conditions=len(wins)))
     pd.DataFrame(rows).to_csv(OUT/'top1_definition_audit.csv',index=False)
     # Unavailable extended transformations: retained as explicitly historical evidence.
-    dump(OUT/'unavailable_analyses.json',{'transformations':'15-option alternative-transform scores absent; preserve GBM-13 13-option/199-dataset diagnostic as history only','holdout_clean':'new DP-SGD clean auxiliary fits absent for exploratory 41-family extension; no clean scores imputed','old_private_search':'historical confirmatory RF-12 search baselines remain 12-option runs; not rebranded final','saturation':'descriptors unchanged, GBM-13 historical diagnostic not reinterpreted as 15-option result'})
+    dump(OUT/'unavailable_analyses.json',{'transformations':'15-option alternative-transform scores absent; preserve 13-option/199-dataset diagnostic as history only','holdout_clean':'new DP-SGD clean auxiliary fits absent for exploratory 41-family extension; no clean scores imputed','old_private_search':'historical confirmatory RF-12 search baselines remain 12-option runs; not rebranded as GBM-15','saturation':'descriptors unchanged, 13-option historical diagnostic not reinterpreted as 15-option result'})
 
 def holdout_figures():
     labels={'gbm15_ba':'Seletor GBM-15','gbm13_ba':'Seletor GBM-13','rf12_ba':'RF-12','b8u_ba':'NB b8u','old_nb_ba':'NB antigo','h27_ba':'H27'}
@@ -138,7 +138,7 @@ def numbers():
         if not (OUT/rel).exists():continue
         before=dict(flatten(json.loads((old/rel).read_text()))) if (old/rel).exists() else {}
         for key,val in flatten(json.loads((OUT/rel).read_text())):
-            if isinstance(val,(int,float)) and not isinstance(val,bool):rows.append(dict(metrica=rel+'#'+key,GBM-13=before.get(key,'não se aplica'),gbm13_1=val,fonte=rel))
+            if isinstance(val,(int,float)) and not isinstance(val,bool):rows.append({'metrica':rel+'#'+key,'GBM-13':before.get(key,'não se aplica'),'gbm15':val,'fonte':rel})
     cross=pd.DataFrame(rows);cross.to_csv(OUT/'numeric_crosswalk.csv',index=False);lines += [mdtable(cross),'','## Tabelas: valores antigos e novos, linha a linha','']
     tree=ast.parse(Path('scripts/write_numbers_portfolio13.py').read_text());tablemap={}
     for node in ast.walk(tree):
@@ -211,4 +211,5 @@ if __name__=='__main__':
     reconcile();holdout_figures()
     import subprocess,sys
     subprocess.run([sys.executable,'scripts/winner_share_ci.py'],check=True)
-    numbers()
+    # NUMBERS.md compara com execuções históricas que não estão no pacote público.
+    if Path('results/dissertation-portfolio13').exists():numbers()

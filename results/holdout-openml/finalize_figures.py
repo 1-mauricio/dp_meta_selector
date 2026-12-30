@@ -20,11 +20,11 @@ def main():
     table=pd.read_csv(OUT/'figure_forest_data.csv').sort_values('gain')
     labels={p:pb.PIPELINE_DISPLAY.get(p,p) for p in P15}
     labels.update({B8:'NB b8u',NB:'NB antigo',pb.SGD_NEW_PIPELINES[0]:'DP-SGD λ regra',
-        pb.SGD_NEW_PIPELINES[1]:'DP-SGD λ=0,0003','gbm13_1':'Seletor GBM-15',
+        pb.SGD_NEW_PIPELINES[1]:'DP-SGD λ=0,0003','gbm15':'Seletor GBM-15',
         'gbm13':'Seletor GBM-13','rf12':'Seletor RF-12'})
     fig,ax=plt.subplots(figsize=(12,9));y=np.arange(len(table))
     ax.hlines(y,100*table.ci_low,100*table.ci_high,color='#555555')
-    ax.scatter(100*table.gain,y,c=['#c04532' if c=='gbm13_1' else '#256582' for c in table.method],zorder=3)
+    ax.scatter(100*table.gain,y,c=['#c04532' if c=='gbm15' else '#256582' for c in table.method],zorder=3)
     ax.set_yticks(y,[labels[c] for c in table.method]);ax.axvline(0,color='gray',lw=1)
     ax.set_xlabel('Ganho de acurácia balanceada frente a b8u (p.p.; IC95% por família)')
     ax.set_title('Holdout final: 2 famílias novas');fig.tight_layout()
@@ -33,10 +33,10 @@ def main():
     cond=pd.read_csv(OUT/'confirmatory/conditions.csv')
     meta=pd.read_csv(MANIFEST).set_index('dataset_id')
     scores=cond.groupby(['dataset_id','epsilon','pipeline']).private_ba.mean().unstack('pipeline')
-    for name in ('gbm13_1','gbm13','rf12'):
+    for name in ('gbm15','gbm13','rf12'):
         scores[name]=pred.set_index(['dataset_id','epsilon'])[name+'_ba']
     scores=scores.reset_index();scores['family_id']=scores.dataset_id.map(meta.semantic_family_id)
-    columns=[*P15,'gbm13_1','gbm13','rf12']
+    columns=[*P15,'gbm15','gbm13','rf12']
     family=scores.groupby(['family_id','dataset_id'])[columns].mean().groupby('family_id').mean()
     ranks=family.rank(axis=1,ascending=False).mean().rename(index=labels)
     record=json.loads((OUT/'critical_difference.json').read_text())

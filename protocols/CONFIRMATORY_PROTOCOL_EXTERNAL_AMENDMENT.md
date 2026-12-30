@@ -1,14 +1,14 @@
-# Emenda ao protocolo confirmatório final — confirmação em repositórios externos
+# Emenda ao protocolo v5.1 — confirmação em repositórios externos
 
 **Estado:** congelada em 2026-11-12, ANTES de listar, baixar ou avaliar qualquer
-dataset das fontes abaixo. O protocolo base é `protocols/CONFIRMATORY_PROTOCOL_FINAL.md`
+dataset das fontes abaixo. O protocolo base é `CONFIRMATORY_PROTOCOL_V5_1.md`
 (sha256 66933d771548a8048b38c5952dbc4a9e1675c31694421c0b39d5063af5dfc183),
 que permanece inalterado. Motivo: o catálogo OpenML tinha só 2 famílias novas
-elegíveis (`results/holdout-openml/SUMMARY.md`).
+elegíveis (`results/holdout-v5_1/SUMMARY.md`).
 
 ## O que NÃO muda
 - Seletores congelados: exatamente os modelos salvos em
-  `results/holdout-openml/models/` (hashes em `results/holdout-openml/frozen.json`).
+  `results/holdout-v5_1/models/` (hashes em `results/holdout-v5_1/frozen.json`).
   Nenhum retreino, nenhum ajuste de τ, fallback, features ou portfólio.
 - Portfólio de 15 opções, 8 ε, 3 repetições, transformação `tanh`, regras de
   split e sementes do benchmark; auditoria de ledger em todo ajuste.

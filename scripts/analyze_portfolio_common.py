@@ -9,7 +9,7 @@ out=Path('results/dissertation');m=_load_manifest('data/openml_manifest_984_comp
 c=pd.read_csv('results/portfolio-984-sgd/conditions_15.csv');ids=set(c.dataset_id)
 old=pd.read_csv('results/portfolio-984-current-slim/conditions.csv')
 rows=[]
-for name,source in [('v4_984_12',old),('common_973_12',c[c.pipeline.isin(sel.pb.PIPELINES)]),('gbm13_973_13',c[~c.pipeline.isin(sel.pb.SGD_NEW_PIPELINES)]),('gbm15_973_15',c)]:
+for name,source in [('portfolio12_984',old),('common_973_12',c[c.pipeline.isin(sel.pb.PIPELINES)]),('portfolio13_973',c[~c.pipeline.isin(sel.pb.SGD_NEW_PIPELINES)]),('portfolio15_973',c)]:
     a,meta,pipes=sel.prepare(source,m);w=a.pivot(index=['dataset_id','epsilon'],columns='pipeline',values='private_ba')
     top=w.max(axis=1);wins=w.sub(top,axis=0).abs().lt(1e-12);share=wins.div(wins.sum(axis=1),axis=0).mean()
     fixed=sel.empirical_best(a);mean=a.groupby(['family_id','pipeline']).private_ba.mean().groupby('pipeline').mean()

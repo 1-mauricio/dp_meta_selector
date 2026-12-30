@@ -98,7 +98,7 @@ def freeze():
     baseline = agg[agg.pipeline.eq(NB)].set_index(['dataset_id','epsilon']).private_ba
     agg['resid'] = agg.private_ba - baseline.loc[list(zip(agg.dataset_id,agg.epsilon))].to_numpy()
     specs = {}
-    for name, pipes, tau in [('gbm13_1', sorted(P15), .02),
+    for name, pipes, tau in [('gbm15', sorted(P15), .02),
                             ('gbm13', sorted((*pb.PIPELINES,B8)), .01)]:
         path = model_dir/f'{name}.joblib'
         block = agg[agg.pipeline.isin(pipes)].reset_index(drop=True)
@@ -340,7 +340,7 @@ def recommendations(manifest, output):
     rows = pd.DataFrame([dict(dataset_id=int(r.dataset_id),epsilon=float(e),pipeline=p)
         for r in manifest.itertuples() for e in EPS for p in sorted(P15)])
     chosen = []
-    for name in ('gbm13_1','gbm13','rf12'):
+    for name in ('gbm15','gbm13','rf12'):
         artifact = joblib.load(OUT/'models'/f'{name}.joblib')
         pipes = artifact['pipes']; frame=rows[rows.pipeline.isin(pipes)].copy()
         x = features(frame,meta,pipes,one_hot=name!='rf12')
@@ -496,7 +496,7 @@ def analyze_population(man, conditions, rec, folder, exploratory):
     assert set(scores.columns)==set(P15)
     meta=man.set_index('dataset_id')
     pred=scores[[B8,NB,pb.H27_PIPELINE]].rename(columns={B8:'b8u_ba',NB:'old_nb_ba',pb.H27_PIPELINE:'h27_ba'})
-    for name in ('gbm13_1','gbm13','rf12'):
+    for name in ('gbm15','gbm13','rf12'):
         picks=rec[rec.selector.eq(name)].set_index(['dataset_id','epsilon']).pipeline
         pred[name+'_pipeline']=picks
         pred[name+'_ba']=[scores.loc[(d,e),p] for (d,e),p in picks.items()]
@@ -595,21 +595,21 @@ def figures():
     cond=pd.read_csv(OUT/'confirmatory/conditions.csv')
     meta=_load_manifest(MANIFEST).set_index('dataset_id')
     scores=cond.groupby(['dataset_id','epsilon','pipeline']).private_ba.mean().unstack('pipeline')
-    for name in ('gbm13_1','gbm13','rf12'):
+    for name in ('gbm15','gbm13','rf12'):
         scores[name]=pred.set_index(['dataset_id','epsilon'])[name+'_ba']
     scores=scores.reset_index()
     scores['family_id']=scores.dataset_id.map(meta.semantic_family_id)
-    columns=[*P15,'gbm13_1','gbm13','rf12']
+    columns=[*P15,'gbm15','gbm13','rf12']
     family=scores.groupby(['family_id','dataset_id'])[columns].mean().groupby('family_id').mean()
     labels={p:pb.PIPELINE_DISPLAY.get(p,p.replace('__',' · ')) for p in P15}
     labels.update({B8:'NB b8u',NB:'NB antigo',pb.SGD_NEW_PIPELINES[0]:'DP-SGD λ regra',
-        pb.SGD_NEW_PIPELINES[1]:'DP-SGD λ=0,003','gbm13_1':'Seletor GBM-15','gbm13':'Seletor GBM-13','rf12':'Seletor RF-12'})
+        pb.SGD_NEW_PIPELINES[1]:'DP-SGD λ=0,0003','gbm15':'Seletor GBM-15','gbm13':'Seletor GBM-13','rf12':'Seletor RF-12'})
     rows=[dict(method=c,**bootstrap((family[c]-family[B8]).to_numpy())) for c in columns if c!=B8]
     table=pd.DataFrame(rows).sort_values('gain')
     table.to_csv(OUT/'figure_forest_data.csv',index=False)
     fig,ax=plt.subplots(figsize=(11,9))
     y=np.arange(len(table)); ax.hlines(y,100*table.ci_low,100*table.ci_high,color='#555555')
-    ax.scatter(100*table.gain,y,c=['#c04532' if c=='gbm13_1' else '#256582' for c in table.method],zorder=3)
+    ax.scatter(100*table.gain,y,c=['#c04532' if c=='gbm15' else '#256582' for c in table.method],zorder=3)
     ax.set_yticks(y,[labels[c] for c in table.method]);ax.axvline(0,color='gray',lw=1)
     ax.set_xlabel('Ganho de acurácia balanceada frente a b8u (p.p.; IC95% por família)')
     ax.set_title(f'Holdout final: {len(family)} famílias novas');fig.tight_layout()

@@ -5,7 +5,7 @@ O critério congelado exige limite inferior do IC95% > 0. Foram usadas somente d
 
 Protocolo SHA256: `66933d771548a8048b38c5952dbc4a9e1675c31694421c0b39d5063af5dfc183`. O [protocolo original](../../protocols/CONFIRMATORY_PROTOCOL_FINAL.md) foi preservado. Nenhum comando git foi executado; o checkout anterior não foi acessado.
 
-Cronologia em UTC (11/11/2026; registros completos no [LOG.md](LOG.md)):
+Cronologia em UTC (11/11/2026; registros completos no LOG.md (não publicado)):
 
 | Etapa | Início UTC | Fim UTC |
 |---|---|---|
@@ -55,4 +55,4 @@ Figuras do holdout novo: [forest PDF](../../figures/dissertation/fig14_holdout_g
 **Desvios operacionais:** os estratos exploratórios do novo holdout foram gravados ao fim da etapa 4, antes da etapa 5; a extensão antiga foi interrompida e retomada sem ajustes limpos auxiliares, após alinhamento privado exato. A [emenda datada](AMENDMENT_EXECUTION.md) mantém tudo que depende dessas mudanças como exploratório. A confirmação nova, os modelos e o código existente de dpmeta foram preservados. Não houve retuning, alteração do protocolo ou substituição por desempenho. Catálogo ativo, semente base herdada, teste bilateral e convenção CVaR foram documentados antes dos resultados.
 Limitações prévias: a configuração foi escolhida no desenvolvimento e com o holdout antigo já aberto; o protocolo é interno/versionado, não um pré-registro público. A escassez de famílias novas torna a interpretação particularmente limitada.
 
-Validação: **102 testes passaram** (14 avisos), verificação independente das recomendações/primária, hashes preservados, disjunção, grades completas, preservação dos resultados antigos e seis arquivos gráficos válidos: [verification_final.json](verification_final.json), [verification_confirmatory.json](verification_confirmatory.json), [pytest_final.log](pytest_final.log).
+Validação: **102 testes passaram** (14 avisos), verificação independente das recomendações/primária, hashes preservados, disjunção, grades completas, preservação dos resultados antigos e seis arquivos gráficos válidos: [verification_final.json](verification_final.json), [verification_confirmatory.json](verification_confirmatory.json).

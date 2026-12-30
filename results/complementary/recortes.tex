@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\caption{Ganho do seletor sobre NBC-uniforme em recortes do desenvolvimento (LODO).}
+\label{tab:recortes}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{lrrr}
+\toprule
+Recorte & Conjuntos & Famílias & Ganho (p.p.) [IC95\%] \\\midrule
+Corpus completo & 973 & 667 & 1,43 [1,12; 1,75] \\
+$n\geq200$ & 771 & 495 & 1,64 [1,26; 2,07] \\
+Critérios da avaliação externa & 692 & 449 & 1,55 [1,17; 1,95] \\
+Fora do acaso sem DP & 736 & 575 & 1,65 [1,30; 2,02] \\
+Fora do acaso sem DP e $n\geq200$ & 564 & 431 & 1,89 [1,45; 2,36] \\
+\bottomrule
+\end{tabular}
+
+\par\smallskip{\footnotesize Fonte: elaboração do autor a partir dos resultados experimentais. Os recortes só filtram a avaliação; o seletor não foi retreinado. Critérios externos: 200 a 50.000 instâncias, 2 a 30 classes e até 512 atributos codificados. Fora do acaso: condições em que a melhor BA sem ruído das 12 opções originais passa de $1/k$ em mais de 2 p.p., com $k$ classes; a contagem de conjuntos inclui os que têm ao menos uma dessas condições. IC95\%: \textit{bootstrap} de famílias, 20.000 reamostragens.}
+\end{table}

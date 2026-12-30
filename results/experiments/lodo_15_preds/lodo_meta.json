@@ -1,0 +1,24 @@
+{
+ "conditions": "results/portfolio-984-v5-sgd/conditions_15.csv",
+ "pipelines": [
+  "categorical_naive_bayes__laplace_histograms",
+  "categorical_naive_bayes__laplace_histograms_b8u",
+  "gnb__analytic_gaussian_equal",
+  "gnb__gaussian_zcdp_equal",
+  "gnb__laplace_equal",
+  "gnb__staircase_vector_equal",
+  "random_forest__analytic_gaussian_parallel_shards",
+  "random_forest__exponential_majority_parallel_shards",
+  "random_forest__laplace_parallel_shards_25",
+  "softmax__analytic_gaussian",
+  "softmax__dp_sgd",
+  "softmax__dp_sgd_clip2_lam0003",
+  "softmax__dp_sgd_clip2_lamrule",
+  "softmax__dp_sgd_clip2_reg003",
+  "softmax__dp_sgd_steps100"
+ ],
+ "families": 667,
+ "conditions_n": 7784,
+ "tau": 0.01,
+ "seconds": 3856.7255260944366
+}

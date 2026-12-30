@@ -1,4 +1,4 @@
-metrica,gbm13,gbm13_1,fonte
+metrica,gbm13,gbm15,fonte
 summary.json#best_fixed_regret.selector.mean,0.14442521250009369,0.13992904536022768,summary.json
 summary.json#best_fixed_regret.selector.median,0.10350529100529096,0.10069444444444446,summary.json
 summary.json#best_fixed_regret.selector.q90,0.32869579733605636,0.32079475308641975,summary.json
@@ -146,9 +146,9 @@ summary.json#h1.median_distinct_winners,5.0,6.0,summary.json
 summary.json#h1.friedman_dataset_chi2,1551.7549673573662,2205.9373747456825,summary.json
 summary.json#h1.friedman_dataset_p,0.0,0.0,summary.json
 summary.json#h1.kendall_W_dataset,0.13290124763252537,0.16193931689514626,summary.json
-summary.json#h1.friedman_family_chi2,1298.4016033986563,2034.0308611001,summary.json
+summary.json#h1.friedman_family_chi2,1298.4016033986563,2029.8819636268715,summary.json
 summary.json#h1.friedman_family_p,1.100881912698495e-270,0.0,summary.json
-summary.json#h1.kendall_W_family,0.16221909087939235,0.21782296649176483,summary.json
+summary.json#h1.kendall_W_family,0.16221909087939235,0.21737866391377936,summary.json
 summary.json#h1.nemenyi_cd,0.7064547004772798,0.8304707877986447,summary.json
 summary.json#h1.spread_median,0.10997852808929148,0.11803925404277515,summary.json
 summary.json#h1.spread_p90,0.3339473180142298,0.34495872666581623,summary.json

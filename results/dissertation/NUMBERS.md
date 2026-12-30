@@ -10,7 +10,7 @@ A lógica compare_vs_b8u.py usa groupby(fam), que descarta os dois IDs sem famí
 
 ## Valores centrais: GBM-13 → GBM-15
 
-| metrica | GBM-13 | gbm13_1 | fonte |
+| metrica | GBM-13 | gbm15 | fonte |
 | --- | --- | --- | --- |
 | summary.json#best_fixed_regret.selector.mean | 0.14442521250009369 | 0.13992904536022768 | summary.json |
 | summary.json#best_fixed_regret.selector.median | 0.10350529100529096 | 0.10069444444444446 | summary.json |
@@ -159,9 +159,9 @@ A lógica compare_vs_b8u.py usa groupby(fam), que descarta os dois IDs sem famí
 | summary.json#h1.friedman_dataset_chi2 | 1551.7549673573662 | 2205.9373747456825 | summary.json |
 | summary.json#h1.friedman_dataset_p | 0.0 | 0.0 | summary.json |
 | summary.json#h1.kendall_W_dataset | 0.13290124763252537 | 0.16193931689514626 | summary.json |
-| summary.json#h1.friedman_family_chi2 | 1298.4016033986563 | 2034.0308611001 | summary.json |
+| summary.json#h1.friedman_family_chi2 | 1298.4016033986563 | 2029.8819636268715 | summary.json |
 | summary.json#h1.friedman_family_p | 1.100881912698495e-270 | 0.0 | summary.json |
-| summary.json#h1.kendall_W_family | 0.16221909087939235 | 0.21782296649176483 | summary.json |
+| summary.json#h1.kendall_W_family | 0.16221909087939235 | 0.21737866391377936 | summary.json |
 | summary.json#h1.nemenyi_cd | 0.7064547004772798 | 0.8304707877986447 | summary.json |
 | summary.json#h1.spread_median | 0.10997852808929148 | 0.11803925404277515 | summary.json |
 | summary.json#h1.spread_p90 | 0.3339473180142298 | 0.34495872666581623 | summary.json |
@@ -2738,7 +2738,7 @@ Valores final — `holdout_summary.json`:
     "bootstrap_seed": 20261111,
     "secondary_test": "paired family sign-flip, two-sided, 50000 draws; Holm across exactly four",
     "selector_recommendations_public_only": true,
-    "recommendation_frequency": "{('rf12', 'categorical_naive_bayes__laplace_histograms'): 0.9375, ('rf12', 'softmax__dp_sgd_clip2_reg003'): 0.0625, ('gbm13', 'categorical_naive_bayes__laplace_histograms_b8u'): 1.0, ('gbm13_1', 'categorical_naive_bayes__laplace_histograms_b8u'): 0.5, ('gbm13_1', 'softmax__dp_sgd_clip2_lamrule'): 0.4375, ('gbm13_1', 'softmax__dp_sgd_clip2_lam0003'): 0.0625}"
+    "recommendation_frequency": "{('rf12', 'categorical_naive_bayes__laplace_histograms'): 0.9375, ('rf12', 'softmax__dp_sgd_clip2_reg003'): 0.0625, ('gbm13', 'categorical_naive_bayes__laplace_histograms_b8u'): 1.0, ('gbm15', 'categorical_naive_bayes__laplace_histograms_b8u'): 0.5, ('gbm15', 'softmax__dp_sgd_clip2_lamrule'): 0.4375, ('gbm15', 'softmax__dp_sgd_clip2_lam0003'): 0.0625}"
   },
   "exploratory_41": {
     "exploratory": true,
@@ -2828,7 +2828,7 @@ Valores final — `holdout_summary.json`:
     "bootstrap_seed": 20261111,
     "secondary_test": "paired family sign-flip, two-sided, 50000 draws; Holm across exactly four",
     "selector_recommendations_public_only": true,
-    "recommendation_frequency": "{('rf12', 'categorical_naive_bayes__laplace_histograms'): 0.7835365853658537, ('rf12', 'softmax__dp_sgd_clip2_reg003'): 0.125, ('rf12', 'softmax__dp_sgd'): 0.057926829268292686, ('rf12', 'softmax__dp_sgd_steps100'): 0.03353658536585366, ('gbm13', 'categorical_naive_bayes__laplace_histograms_b8u'): 0.875, ('gbm13', 'softmax__dp_sgd_clip2_reg003'): 0.11585365853658537, ('gbm13', 'categorical_naive_bayes__laplace_histograms'): 0.003048780487804878, ('gbm13', 'softmax__analytic_gaussian'): 0.003048780487804878, ('gbm13', 'softmax__dp_sgd'): 0.003048780487804878, ('gbm13_1', 'categorical_naive_bayes__laplace_histograms_b8u'): 0.8658536585365854, ('gbm13_1', 'softmax__dp_sgd_clip2_reg003'): 0.0701219512195122, ('gbm13_1', 'softmax__dp_sgd_clip2_lamrule'): 0.036585365853658534, ('gbm13_1', 'categorical_naive_bayes__laplace_histograms'): 0.012195121951219513, ('gbm13_1', 'softmax__dp_sgd_clip2_lam0003'): 0.012195121951219513, ('gbm13_1', 'softmax__dp_sgd_steps100'): 0.003048780487804878}"
+    "recommendation_frequency": "{('rf12', 'categorical_naive_bayes__laplace_histograms'): 0.7835365853658537, ('rf12', 'softmax__dp_sgd_clip2_reg003'): 0.125, ('rf12', 'softmax__dp_sgd'): 0.057926829268292686, ('rf12', 'softmax__dp_sgd_steps100'): 0.03353658536585366, ('gbm13', 'categorical_naive_bayes__laplace_histograms_b8u'): 0.875, ('gbm13', 'softmax__dp_sgd_clip2_reg003'): 0.11585365853658537, ('gbm13', 'categorical_naive_bayes__laplace_histograms'): 0.003048780487804878, ('gbm13', 'softmax__analytic_gaussian'): 0.003048780487804878, ('gbm13', 'softmax__dp_sgd'): 0.003048780487804878, ('gbm15', 'categorical_naive_bayes__laplace_histograms_b8u'): 0.8658536585365854, ('gbm15', 'softmax__dp_sgd_clip2_reg003'): 0.0701219512195122, ('gbm15', 'softmax__dp_sgd_clip2_lamrule'): 0.036585365853658534, ('gbm15', 'categorical_naive_bayes__laplace_histograms'): 0.012195121951219513, ('gbm15', 'softmax__dp_sgd_clip2_lam0003'): 0.012195121951219513, ('gbm15', 'softmax__dp_sgd_steps100'): 0.003048780487804878}"
   }
 }
 
@@ -14415,10 +14415,10 @@ Softmax & média dos gradientes recortados, a cada passo & perturbação de grad
 
 | portfolio | datasets | families | options | conditions | best_fixed | best_fixed_ba_equal_family | oracle_ba_equal_dataset | oracle_gain_equal_dataset | friedman_chi2 | friedman_p | kendall_W | ties | all_tied | spread_median | top_two_gap_median |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| v4_984_12 | 984 | 678 | 12 | 7872 | categorical_naive_bayes__laplace_histograms | 0.4711901581153566 | 0.4792583199605015 | 0.0436320859672383 | 999.2687312388192 | 2.7577311709974343e-207 | 0.0923197275719529 | 1048 | 443 | 0.0983624858624858 | 0.0113676249488513 |
+| portfolio12_984 | 984 | 678 | 12 | 7872 | categorical_naive_bayes__laplace_histograms | 0.4711901581153566 | 0.4792583199605015 | 0.0436320859672383 | 999.2687312388192 | 2.7577311709974343e-207 | 0.0923197275719529 | 1048 | 443 | 0.0983624858624858 | 0.0113676249488513 |
 | common_973_12 | 973 | 667 | 12 | 7784 | categorical_naive_bayes__laplace_histograms | 0.4752274895533694 | 0.4810877403854142 | 0.0430959391734341 | 983.3675226946488 | 7.280648989907727e-204 | 0.0918777466780013 | 1046 | 443 | 0.0982550370321089 | 0.0113524713249812 |
-| gbm13_973_13 | 973 | 667 | 13 | 7784 | categorical_naive_bayes__laplace_histograms_b8u | 0.483700988467066 | 0.4901488964071013 | 0.0424737903656928 | 1551.7549673573662 | 0.0 | 0.1329012476325253 | 1053 | 417 | 0.1099785280892914 | 0.0106405100969665 |
-| gbm15_973_15 | 973 | 667 | 15 | 7784 | softmax__dp_sgd_clip2_lam0003 | 0.4864798802729514 | 0.4957422852156228 | 0.0481049025180263 | 2205.9373747456825 | 0.0 | 0.1619393168951462 | 1981 | 334 | 0.1180392540427751 | 0.0055555555555555 |
+| portfolio13_973 | 973 | 667 | 13 | 7784 | categorical_naive_bayes__laplace_histograms_b8u | 0.483700988467066 | 0.4901488964071013 | 0.0424737903656928 | 1551.7549673573662 | 0.0 | 0.1329012476325253 | 1053 | 417 | 0.1099785280892914 | 0.0106405100969665 |
+| portfolio15_973 | 973 | 667 | 15 | 7784 | softmax__dp_sgd_clip2_lam0003 | 0.4864798802729514 | 0.4957422852156228 | 0.0481049025180263 | 2205.9373747456825 | 0.0 | 0.1619393168951462 | 1981 | 334 | 0.1180392540427751 | 0.0055555555555555 |
 
 ### portfolio_group_contribution.csv
 
@@ -14433,131 +14433,131 @@ Softmax & média dos gradientes recortados, a cada passo & perturbação de grad
 
 | option1 | option2 | rank_difference | p_nemenyi |
 | --- | --- | --- | --- |
-| categorical_naive_bayes__laplace_histograms | categorical_naive_bayes__laplace_histograms_b8u | 0.5607196401799106 | 0.598299360917323 |
-| categorical_naive_bayes__laplace_histograms | gnb__analytic_gaussian_equal | 3.590704647676162 | 0.0 |
-| categorical_naive_bayes__laplace_histograms | gnb__gaussian_zcdp_equal | 3.693403298350825 | 0.0 |
-| categorical_naive_bayes__laplace_histograms | gnb__laplace_equal | 4.0547226386806585 | 0.0 |
+| categorical_naive_bayes__laplace_histograms | categorical_naive_bayes__laplace_histograms_b8u | 0.553223388305847 | 0.6213098511947568 |
+| categorical_naive_bayes__laplace_histograms | gnb__analytic_gaussian_equal | 3.5884557721139423 | 0.0 |
+| categorical_naive_bayes__laplace_histograms | gnb__gaussian_zcdp_equal | 3.68815592203898 | 0.0 |
+| categorical_naive_bayes__laplace_histograms | gnb__laplace_equal | 4.049475262368816 | 0.0 |
 | categorical_naive_bayes__laplace_histograms | gnb__staircase_vector_equal | 4.895052473763117 | 0.0 |
-| categorical_naive_bayes__laplace_histograms | random_forest__analytic_gaussian_parallel_shards | 4.023988005997001 | 0.0 |
-| categorical_naive_bayes__laplace_histograms | random_forest__exponential_majority_parallel_shards | 4.4790104947526235 | 0.0 |
-| categorical_naive_bayes__laplace_histograms | random_forest__laplace_parallel_shards_25 | 3.3943028485757125 | 0.0 |
-| categorical_naive_bayes__laplace_histograms | softmax__analytic_gaussian | 2.493253373313342 | 0.0 |
-| categorical_naive_bayes__laplace_histograms | softmax__dp_sgd | 3.280359820089954 | 0.0 |
-| categorical_naive_bayes__laplace_histograms | softmax__dp_sgd_clip2_lam0003 | 0.9122938530734634 | 0.0160490168022043 |
-| categorical_naive_bayes__laplace_histograms | softmax__dp_sgd_clip2_lamrule | 0.7451274362818596 | 0.1371770919248435 |
-| categorical_naive_bayes__laplace_histograms | softmax__dp_sgd_clip2_reg003 | 0.7623688155922039 | 0.1136139698458025 |
-| categorical_naive_bayes__laplace_histograms | softmax__dp_sgd_steps100 | 2.7008995502248876 | 0.0 |
-| categorical_naive_bayes__laplace_histograms_b8u | gnb__analytic_gaussian_equal | 4.151424287856073 | 0.0 |
-| categorical_naive_bayes__laplace_histograms_b8u | gnb__gaussian_zcdp_equal | 4.2541229385307355 | 0.0 |
-| categorical_naive_bayes__laplace_histograms_b8u | gnb__laplace_equal | 4.615442278860569 | 0.0 |
-| categorical_naive_bayes__laplace_histograms_b8u | gnb__staircase_vector_equal | 5.455772113943028 | 0.0 |
-| categorical_naive_bayes__laplace_histograms_b8u | random_forest__analytic_gaussian_parallel_shards | 4.584707646176912 | 0.0 |
-| categorical_naive_bayes__laplace_histograms_b8u | random_forest__exponential_majority_parallel_shards | 5.039730134932534 | 0.0 |
-| categorical_naive_bayes__laplace_histograms_b8u | random_forest__laplace_parallel_shards_25 | 3.955022488755623 | 0.0 |
-| categorical_naive_bayes__laplace_histograms_b8u | softmax__analytic_gaussian | 3.053973013493253 | 0.0 |
-| categorical_naive_bayes__laplace_histograms_b8u | softmax__dp_sgd | 3.841079460269865 | 0.0 |
-| categorical_naive_bayes__laplace_histograms_b8u | softmax__dp_sgd_clip2_lam0003 | 0.3515742128935528 | 0.9841924917565752 |
+| categorical_naive_bayes__laplace_histograms | random_forest__analytic_gaussian_parallel_shards | 4.029985007496251 | 0.0 |
+| categorical_naive_bayes__laplace_histograms | random_forest__exponential_majority_parallel_shards | 4.478260869565217 | 0.0 |
+| categorical_naive_bayes__laplace_histograms | random_forest__laplace_parallel_shards_25 | 3.38230884557721 | 0.0 |
+| categorical_naive_bayes__laplace_histograms | softmax__analytic_gaussian | 2.494002998500749 | 0.0 |
+| categorical_naive_bayes__laplace_histograms | softmax__dp_sgd | 3.281859070464767 | 0.0 |
+| categorical_naive_bayes__laplace_histograms | softmax__dp_sgd_clip2_lam0003 | 0.8988005997001505 | 0.0195645688213047 |
+| categorical_naive_bayes__laplace_histograms | softmax__dp_sgd_clip2_lamrule | 0.7376311844077961 | 0.1485140519062404 |
+| categorical_naive_bayes__laplace_histograms | softmax__dp_sgd_clip2_reg003 | 0.755622188905547 | 0.1224269619788128 |
+| categorical_naive_bayes__laplace_histograms | softmax__dp_sgd_steps100 | 2.6964017991004496 | 0.0 |
+| categorical_naive_bayes__laplace_histograms_b8u | gnb__analytic_gaussian_equal | 4.141679160419789 | 0.0 |
+| categorical_naive_bayes__laplace_histograms_b8u | gnb__gaussian_zcdp_equal | 4.241379310344827 | 0.0 |
+| categorical_naive_bayes__laplace_histograms_b8u | gnb__laplace_equal | 4.602698650674663 | 0.0 |
+| categorical_naive_bayes__laplace_histograms_b8u | gnb__staircase_vector_equal | 5.448275862068964 | 0.0 |
+| categorical_naive_bayes__laplace_histograms_b8u | random_forest__analytic_gaussian_parallel_shards | 4.583208395802098 | 0.0 |
+| categorical_naive_bayes__laplace_histograms_b8u | random_forest__exponential_majority_parallel_shards | 5.031484257871064 | 0.0 |
+| categorical_naive_bayes__laplace_histograms_b8u | random_forest__laplace_parallel_shards_25 | 3.935532233883057 | 0.0 |
+| categorical_naive_bayes__laplace_histograms_b8u | softmax__analytic_gaussian | 3.047226386806596 | 0.0 |
+| categorical_naive_bayes__laplace_histograms_b8u | softmax__dp_sgd | 3.8350824587706143 | 0.0 |
+| categorical_naive_bayes__laplace_histograms_b8u | softmax__dp_sgd_clip2_lam0003 | 0.3455772113943034 | 0.9865316031620686 |
 | categorical_naive_bayes__laplace_histograms_b8u | softmax__dp_sgd_clip2_lamrule | 0.184407796101949 | 0.9999884233236348 |
-| categorical_naive_bayes__laplace_histograms_b8u | softmax__dp_sgd_clip2_reg003 | 1.3230884557721143 | 6.776759826410128e-06 |
-| categorical_naive_bayes__laplace_histograms_b8u | softmax__dp_sgd_steps100 | 3.261619190404798 | 0.0 |
-| gnb__analytic_gaussian_equal | gnb__gaussian_zcdp_equal | 0.1026986506746627 | 0.9999999947041386 |
-| gnb__analytic_gaussian_equal | gnb__laplace_equal | 0.4640179910044963 | 0.8562868104877306 |
-| gnb__analytic_gaussian_equal | gnb__staircase_vector_equal | 1.3043478260869552 | 1.0328850769347753e-05 |
-| gnb__analytic_gaussian_equal | random_forest__analytic_gaussian_parallel_shards | 0.4332833583208391 | 0.9104782652889084 |
-| gnb__analytic_gaussian_equal | random_forest__exponential_majority_parallel_shards | 0.8883058470764613 | 0.0227582340397265 |
-| gnb__analytic_gaussian_equal | random_forest__laplace_parallel_shards_25 | 0.1964017991004496 | 0.99997461118299 |
-| gnb__analytic_gaussian_equal | softmax__analytic_gaussian | 1.09745127436282 | 0.0007184529518466 |
-| gnb__analytic_gaussian_equal | softmax__dp_sgd | 0.3103448275862082 | 0.9952980051952668 |
-| gnb__analytic_gaussian_equal | softmax__dp_sgd_clip2_lam0003 | 4.502998500749626 | 0.0 |
-| gnb__analytic_gaussian_equal | softmax__dp_sgd_clip2_lamrule | 4.335832083958022 | 0.0 |
-| gnb__analytic_gaussian_equal | softmax__dp_sgd_clip2_reg003 | 2.8283358320839582 | 0.0 |
-| gnb__analytic_gaussian_equal | softmax__dp_sgd_steps100 | 0.8898050974512746 | 0.0222753348603784 |
-| gnb__gaussian_zcdp_equal | gnb__laplace_equal | 0.3613193403298336 | 0.979713507923222 |
-| gnb__gaussian_zcdp_equal | gnb__staircase_vector_equal | 1.2016491754122924 | 9.335196742188412e-05 |
-| gnb__gaussian_zcdp_equal | random_forest__analytic_gaussian_parallel_shards | 0.3305847076461763 | 0.9911826734465218 |
-| gnb__gaussian_zcdp_equal | random_forest__exponential_majority_parallel_shards | 0.7856071964017985 | 0.0870244642605362 |
-| gnb__gaussian_zcdp_equal | random_forest__laplace_parallel_shards_25 | 0.2991004497751124 | 0.9967846601849968 |
-| gnb__gaussian_zcdp_equal | softmax__analytic_gaussian | 1.2001499250374827 | 9.626838828769024e-05 |
-| gnb__gaussian_zcdp_equal | softmax__dp_sgd | 0.4130434782608709 | 0.937538877307191 |
-| gnb__gaussian_zcdp_equal | softmax__dp_sgd_clip2_lam0003 | 4.605697151424288 | 0.0 |
-| gnb__gaussian_zcdp_equal | softmax__dp_sgd_clip2_lamrule | 4.4385307346326845 | 0.0 |
-| gnb__gaussian_zcdp_equal | softmax__dp_sgd_clip2_reg003 | 2.931034482758621 | 0.0 |
-| gnb__gaussian_zcdp_equal | softmax__dp_sgd_steps100 | 0.9925037481259372 | 0.0045550510983445 |
-| gnb__laplace_equal | gnb__staircase_vector_equal | 0.8403298350824588 | 0.0439699389577512 |
-| gnb__laplace_equal | random_forest__analytic_gaussian_parallel_shards | 0.0307346326836572 | 0.9999999999999996 |
-| gnb__laplace_equal | random_forest__exponential_majority_parallel_shards | 0.4242878560719649 | 0.923328272729484 |
-| gnb__laplace_equal | random_forest__laplace_parallel_shards_25 | 0.660419790104946 | 0.3065320954343004 |
-| gnb__laplace_equal | softmax__analytic_gaussian | 1.5614692653673163 | 1.9011734408991288e-08 |
-| gnb__laplace_equal | softmax__dp_sgd | 0.7743628185907045 | 0.0991844210844197 |
-| gnb__laplace_equal | softmax__dp_sgd_clip2_lam0003 | 4.967016491754122 | 0.0 |
-| gnb__laplace_equal | softmax__dp_sgd_clip2_lamrule | 4.799850074962518 | 0.0 |
-| gnb__laplace_equal | softmax__dp_sgd_clip2_reg003 | 3.2923538230884546 | 0.0 |
-| gnb__laplace_equal | softmax__dp_sgd_steps100 | 1.353823088455771 | 3.3513683341812595e-06 |
-| gnb__staircase_vector_equal | random_forest__analytic_gaussian_parallel_shards | 0.8710644677661161 | 0.0290157657507702 |
-| gnb__staircase_vector_equal | random_forest__exponential_majority_parallel_shards | 0.4160419790104939 | 0.9339462148444236 |
-| gnb__staircase_vector_equal | random_forest__laplace_parallel_shards_25 | 1.5007496251874048 | 9.290596880706661e-08 |
-| gnb__staircase_vector_equal | softmax__analytic_gaussian | 2.401799100449775 | 0.0 |
-| gnb__staircase_vector_equal | softmax__dp_sgd | 1.6146926536731634 | 4.501438666260071e-09 |
-| gnb__staircase_vector_equal | softmax__dp_sgd_clip2_lam0003 | 5.807346326836581 | 0.0 |
-| gnb__staircase_vector_equal | softmax__dp_sgd_clip2_lamrule | 5.640179910044977 | 0.0 |
-| gnb__staircase_vector_equal | softmax__dp_sgd_clip2_reg003 | 4.132683658170913 | 0.0 |
-| gnb__staircase_vector_equal | softmax__dp_sgd_steps100 | 2.1941529235382298 | 1.1102230246251563e-16 |
-| random_forest__analytic_gaussian_parallel_shards | random_forest__exponential_majority_parallel_shards | 0.4550224887556222 | 0.8738032846481467 |
-| random_forest__analytic_gaussian_parallel_shards | random_forest__laplace_parallel_shards_25 | 0.6296851574212887 | 0.3893293287671051 |
-| random_forest__analytic_gaussian_parallel_shards | softmax__analytic_gaussian | 1.530734632683659 | 4.2765251673237976e-08 |
-| random_forest__analytic_gaussian_parallel_shards | softmax__dp_sgd | 0.7436281859070473 | 0.1393903115615714 |
-| random_forest__analytic_gaussian_parallel_shards | softmax__dp_sgd_clip2_lam0003 | 4.936281859070465 | 0.0 |
-| random_forest__analytic_gaussian_parallel_shards | softmax__dp_sgd_clip2_lamrule | 4.769115442278861 | 0.0 |
-| random_forest__analytic_gaussian_parallel_shards | softmax__dp_sgd_clip2_reg003 | 3.2616191904047973 | 0.0 |
-| random_forest__analytic_gaussian_parallel_shards | softmax__dp_sgd_steps100 | 1.3230884557721136 | 6.776759826410128e-06 |
-| random_forest__exponential_majority_parallel_shards | random_forest__laplace_parallel_shards_25 | 1.084707646176911 | 0.0009094386691443 |
-| random_forest__exponential_majority_parallel_shards | softmax__analytic_gaussian | 1.9857571214392813 | 5.3734794391857577e-14 |
-| random_forest__exponential_majority_parallel_shards | softmax__dp_sgd | 1.1986506746626695 | 9.92719345562776e-05 |
-| random_forest__exponential_majority_parallel_shards | softmax__dp_sgd_clip2_lam0003 | 5.391304347826087 | 0.0 |
-| random_forest__exponential_majority_parallel_shards | softmax__dp_sgd_clip2_lamrule | 5.224137931034483 | 0.0 |
-| random_forest__exponential_majority_parallel_shards | softmax__dp_sgd_clip2_reg003 | 3.716641679160419 | 0.0 |
-| random_forest__exponential_majority_parallel_shards | softmax__dp_sgd_steps100 | 1.778110944527736 | 4.0357606145846596e-11 |
-| random_forest__laplace_parallel_shards_25 | softmax__analytic_gaussian | 0.9010494752623704 | 0.0189346387841615 |
-| random_forest__laplace_parallel_shards_25 | softmax__dp_sgd | 0.1139430284857585 | 0.99999997849083 |
-| random_forest__laplace_parallel_shards_25 | softmax__dp_sgd_clip2_lam0003 | 4.306596701649176 | 0.0 |
-| random_forest__laplace_parallel_shards_25 | softmax__dp_sgd_clip2_lamrule | 4.139430284857572 | 0.0 |
-| random_forest__laplace_parallel_shards_25 | softmax__dp_sgd_clip2_reg003 | 2.6319340329835086 | 0.0 |
-| random_forest__laplace_parallel_shards_25 | softmax__dp_sgd_steps100 | 0.6934032983508249 | 0.2297495108507633 |
-| softmax__analytic_gaussian | softmax__dp_sgd | 0.7871064467766118 | 0.0854986373506928 |
-| softmax__analytic_gaussian | softmax__dp_sgd_clip2_lam0003 | 3.4055472263868056 | 0.0 |
-| softmax__analytic_gaussian | softmax__dp_sgd_clip2_lamrule | 3.238380809595202 | 0.0 |
-| softmax__analytic_gaussian | softmax__dp_sgd_clip2_reg003 | 1.7308845577211385 | 1.6488421739069279e-10 |
-| softmax__analytic_gaussian | softmax__dp_sgd_steps100 | 0.2076461769115454 | 0.9999497077291905 |
-| softmax__dp_sgd | softmax__dp_sgd_clip2_lam0003 | 4.192653673163417 | 0.0 |
-| softmax__dp_sgd | softmax__dp_sgd_clip2_lamrule | 4.025487256371814 | 0.0 |
-| softmax__dp_sgd | softmax__dp_sgd_clip2_reg003 | 2.51799100449775 | 0.0 |
-| softmax__dp_sgd | softmax__dp_sgd_steps100 | 0.5794602698650664 | 0.5402742419181941 |
-| softmax__dp_sgd_clip2_lam0003 | softmax__dp_sgd_clip2_lamrule | 0.1671664167916038 | 0.9999966664146248 |
-| softmax__dp_sgd_clip2_lam0003 | softmax__dp_sgd_clip2_reg003 | 1.6746626686656674 | 8.397059714226883e-10 |
-| softmax__dp_sgd_clip2_lam0003 | softmax__dp_sgd_steps100 | 3.613193403298351 | 0.0 |
-| softmax__dp_sgd_clip2_lamrule | softmax__dp_sgd_clip2_reg003 | 1.5074962518740636 | 7.812541169549547e-08 |
-| softmax__dp_sgd_clip2_lamrule | softmax__dp_sgd_steps100 | 3.446026986506747 | 0.0 |
-| softmax__dp_sgd_clip2_reg003 | softmax__dp_sgd_steps100 | 1.9385307346326837 | 2.576827640154989e-13 |
+| categorical_naive_bayes__laplace_histograms_b8u | softmax__dp_sgd_clip2_reg003 | 1.308845577211394 | 9.34034741706391e-06 |
+| categorical_naive_bayes__laplace_histograms_b8u | softmax__dp_sgd_steps100 | 3.2496251874062967 | 0.0 |
+| gnb__analytic_gaussian_equal | gnb__gaussian_zcdp_equal | 0.099700149925038 | 0.9999999964557869 |
+| gnb__analytic_gaussian_equal | gnb__laplace_equal | 0.4610194902548734 | 0.8622765601226697 |
+| gnb__analytic_gaussian_equal | gnb__staircase_vector_equal | 1.306596701649175 | 9.822597594855154e-06 |
+| gnb__analytic_gaussian_equal | random_forest__analytic_gaussian_parallel_shards | 0.4415292353823083 | 0.8975102452428965 |
+| gnb__analytic_gaussian_equal | random_forest__exponential_majority_parallel_shards | 0.8898050974512746 | 0.0222753348603784 |
+| gnb__analytic_gaussian_equal | random_forest__laplace_parallel_shards_25 | 0.2061469265367321 | 0.999953962045094 |
+| gnb__analytic_gaussian_equal | softmax__analytic_gaussian | 1.0944527736131937 | 0.0007596390369729 |
+| gnb__analytic_gaussian_equal | softmax__dp_sgd | 0.3065967016491751 | 0.9958468947791288 |
+| gnb__analytic_gaussian_equal | softmax__dp_sgd_clip2_lam0003 | 4.487256371814093 | 0.0 |
+| gnb__analytic_gaussian_equal | softmax__dp_sgd_clip2_lamrule | 4.326086956521738 | 0.0 |
+| gnb__analytic_gaussian_equal | softmax__dp_sgd_clip2_reg003 | 2.8328335832083953 | 0.0 |
+| gnb__analytic_gaussian_equal | softmax__dp_sgd_steps100 | 0.8920539730134927 | 0.0215680492553298 |
+| gnb__gaussian_zcdp_equal | gnb__laplace_equal | 0.3613193403298353 | 0.9797135079232212 |
+| gnb__gaussian_zcdp_equal | gnb__staircase_vector_equal | 1.206896551724137 | 8.379642912381691e-05 |
+| gnb__gaussian_zcdp_equal | random_forest__analytic_gaussian_parallel_shards | 0.3418290854572703 | 0.9878465812461388 |
+| gnb__gaussian_zcdp_equal | random_forest__exponential_majority_parallel_shards | 0.7901049475262365 | 0.0825123125076943 |
+| gnb__gaussian_zcdp_equal | random_forest__laplace_parallel_shards_25 | 0.3058470764617702 | 0.995949956087122 |
+| gnb__gaussian_zcdp_equal | softmax__analytic_gaussian | 1.1941529235382315 | 0.0001088303596641 |
+| gnb__gaussian_zcdp_equal | softmax__dp_sgd | 0.4062968515742131 | 0.9451137454648372 |
+| gnb__gaussian_zcdp_equal | softmax__dp_sgd_clip2_lam0003 | 4.586956521739131 | 0.0 |
+| gnb__gaussian_zcdp_equal | softmax__dp_sgd_clip2_lamrule | 4.425787106446776 | 0.0 |
+| gnb__gaussian_zcdp_equal | softmax__dp_sgd_clip2_reg003 | 2.932533733133434 | 0.0 |
+| gnb__gaussian_zcdp_equal | softmax__dp_sgd_steps100 | 0.9917541229385308 | 0.0046118843074037 |
+| gnb__laplace_equal | gnb__staircase_vector_equal | 0.8455772113943016 | 0.041023276589447 |
+| gnb__laplace_equal | random_forest__analytic_gaussian_parallel_shards | 0.019490254872565 | 1.0 |
+| gnb__laplace_equal | random_forest__exponential_majority_parallel_shards | 0.4287856071964011 | 0.9170707805430612 |
+| gnb__laplace_equal | random_forest__laplace_parallel_shards_25 | 0.6671664167916056 | 0.2897409587166278 |
+| gnb__laplace_equal | softmax__analytic_gaussian | 1.555472263868067 | 2.2297161450524072e-08 |
+| gnb__laplace_equal | softmax__dp_sgd | 0.7676161919040485 | 0.107109812446697 |
+| gnb__laplace_equal | softmax__dp_sgd_clip2_lam0003 | 4.948275862068966 | 0.0 |
+| gnb__laplace_equal | softmax__dp_sgd_clip2_lamrule | 4.787106446776612 | 0.0 |
+| gnb__laplace_equal | softmax__dp_sgd_clip2_reg003 | 3.2938530734632687 | 0.0 |
+| gnb__laplace_equal | softmax__dp_sgd_steps100 | 1.353073463268366 | 3.410072243692497e-06 |
+| gnb__staircase_vector_equal | random_forest__analytic_gaussian_parallel_shards | 0.8650674662668667 | 0.0315226680510598 |
+| gnb__staircase_vector_equal | random_forest__exponential_majority_parallel_shards | 0.4167916041979005 | 0.9330259274220752 |
+| gnb__staircase_vector_equal | random_forest__laplace_parallel_shards_25 | 1.5127436281859072 | 6.823974540992594e-08 |
+| gnb__staircase_vector_equal | softmax__analytic_gaussian | 2.401049475262369 | 0.0 |
+| gnb__staircase_vector_equal | softmax__dp_sgd | 1.61319340329835 | 4.690865473833128e-09 |
+| gnb__staircase_vector_equal | softmax__dp_sgd_clip2_lam0003 | 5.793853073463268 | 0.0 |
+| gnb__staircase_vector_equal | softmax__dp_sgd_clip2_lamrule | 5.632683658170913 | 0.0 |
+| gnb__staircase_vector_equal | softmax__dp_sgd_clip2_reg003 | 4.13943028485757 | 0.0 |
+| gnb__staircase_vector_equal | softmax__dp_sgd_steps100 | 2.1986506746626677 | 1.1102230246251563e-16 |
+| random_forest__analytic_gaussian_parallel_shards | random_forest__exponential_majority_parallel_shards | 0.4482758620689662 | 0.8860434475294974 |
+| random_forest__analytic_gaussian_parallel_shards | random_forest__laplace_parallel_shards_25 | 0.6476761619190405 | 0.3396689840702754 |
+| random_forest__analytic_gaussian_parallel_shards | softmax__analytic_gaussian | 1.535982008995502 | 3.727871145109418e-08 |
+| random_forest__analytic_gaussian_parallel_shards | softmax__dp_sgd | 0.7481259370314834 | 0.1328309406080891 |
+| random_forest__analytic_gaussian_parallel_shards | softmax__dp_sgd_clip2_lam0003 | 4.928785607196401 | 0.0 |
+| random_forest__analytic_gaussian_parallel_shards | softmax__dp_sgd_clip2_lamrule | 4.767616191904047 | 0.0 |
+| random_forest__analytic_gaussian_parallel_shards | softmax__dp_sgd_clip2_reg003 | 3.2743628185907037 | 0.0 |
+| random_forest__analytic_gaussian_parallel_shards | softmax__dp_sgd_steps100 | 1.333583208395801 | 5.338105206087462e-06 |
+| random_forest__exponential_majority_parallel_shards | random_forest__laplace_parallel_shards_25 | 1.0959520239880067 | 0.0007387747841335 |
+| random_forest__exponential_majority_parallel_shards | softmax__analytic_gaussian | 1.984257871064468 | 5.6510351953420474e-14 |
+| random_forest__exponential_majority_parallel_shards | softmax__dp_sgd | 1.1964017991004496 | 0.0001039460359046 |
+| random_forest__exponential_majority_parallel_shards | softmax__dp_sgd_clip2_lam0003 | 5.377061469265367 | 0.0 |
+| random_forest__exponential_majority_parallel_shards | softmax__dp_sgd_clip2_lamrule | 5.215892053973013 | 0.0 |
+| random_forest__exponential_majority_parallel_shards | softmax__dp_sgd_clip2_reg003 | 3.72263868065967 | 0.0 |
+| random_forest__exponential_majority_parallel_shards | softmax__dp_sgd_steps100 | 1.7818590704647672 | 3.6035729955585794e-11 |
+| random_forest__laplace_parallel_shards_25 | softmax__analytic_gaussian | 0.8883058470764613 | 0.0227582340397265 |
+| random_forest__laplace_parallel_shards_25 | softmax__dp_sgd | 0.1004497751124429 | 0.9999999960767804 |
+| random_forest__laplace_parallel_shards_25 | softmax__dp_sgd_clip2_lam0003 | 4.281109445277361 | 0.0 |
+| random_forest__laplace_parallel_shards_25 | softmax__dp_sgd_clip2_lamrule | 4.119940029985006 | 0.0 |
+| random_forest__laplace_parallel_shards_25 | softmax__dp_sgd_clip2_reg003 | 2.626686656671663 | 0.0 |
+| random_forest__laplace_parallel_shards_25 | softmax__dp_sgd_steps100 | 0.6859070464767605 | 0.2460053417178727 |
+| softmax__analytic_gaussian | softmax__dp_sgd | 0.7878560719640184 | 0.08474392761254 |
+| softmax__analytic_gaussian | softmax__dp_sgd_clip2_lam0003 | 3.3928035982008993 | 0.0 |
+| softmax__analytic_gaussian | softmax__dp_sgd_clip2_lamrule | 3.231634182908545 | 0.0 |
+| softmax__analytic_gaussian | softmax__dp_sgd_clip2_reg003 | 1.7383808095952018 | 1.3219547678744448e-10 |
+| softmax__analytic_gaussian | softmax__dp_sgd_steps100 | 0.2023988005997008 | 0.9999632233613516 |
+| softmax__dp_sgd | softmax__dp_sgd_clip2_lam0003 | 4.180659670164918 | 0.0 |
+| softmax__dp_sgd | softmax__dp_sgd_clip2_lamrule | 4.019490254872563 | 0.0 |
+| softmax__dp_sgd | softmax__dp_sgd_clip2_reg003 | 2.52623688155922 | 0.0 |
+| softmax__dp_sgd | softmax__dp_sgd_steps100 | 0.5854572713643176 | 0.5217085061990678 |
+| softmax__dp_sgd_clip2_lam0003 | softmax__dp_sgd_clip2_lamrule | 0.1611694152923544 | 0.99999791502535 |
+| softmax__dp_sgd_clip2_lam0003 | softmax__dp_sgd_clip2_reg003 | 1.6544227886056977 | 1.4897374445155263e-09 |
+| softmax__dp_sgd_clip2_lam0003 | softmax__dp_sgd_steps100 | 3.5952023988006 | 0.0 |
+| softmax__dp_sgd_clip2_lamrule | softmax__dp_sgd_clip2_reg003 | 1.493253373313343 | 1.1253104026387463e-07 |
+| softmax__dp_sgd_clip2_lamrule | softmax__dp_sgd_steps100 | 3.4340329835082457 | 0.0 |
+| softmax__dp_sgd_clip2_reg003 | softmax__dp_sgd_steps100 | 1.9407796101949024 | 2.392530618067213e-13 |
 
 ### portfolio_ranks_family.csv
 
 | pipeline | mean_rank |
 | --- | --- |
 | categorical_naive_bayes__laplace_histograms | 5.6566716641679164 |
-| categorical_naive_bayes__laplace_histograms_b8u | 5.095952023988006 |
-| gnb__analytic_gaussian_equal | 9.24737631184408 |
-| gnb__gaussian_zcdp_equal | 9.35007496251874 |
-| gnb__laplace_equal | 9.711394302848577 |
+| categorical_naive_bayes__laplace_histograms_b8u | 5.103448275862069 |
+| gnb__analytic_gaussian_equal | 9.24512743628186 |
+| gnb__gaussian_zcdp_equal | 9.344827586206897 |
+| gnb__laplace_equal | 9.706146926536732 |
 | gnb__staircase_vector_equal | 10.551724137931034 |
-| random_forest__analytic_gaussian_parallel_shards | 9.680659670164918 |
-| random_forest__exponential_majority_parallel_shards | 10.13568215892054 |
-| random_forest__laplace_parallel_shards_25 | 9.050974512743627 |
-| softmax__analytic_gaussian | 8.149925037481259 |
-| softmax__dp_sgd | 8.93703148425787 |
-| softmax__dp_sgd_clip2_lam0003 | 4.744377811094453 |
-| softmax__dp_sgd_clip2_lamrule | 4.911544227886057 |
-| softmax__dp_sgd_clip2_reg003 | 6.41904047976012 |
-| softmax__dp_sgd_steps100 | 8.357571214392804 |
+| random_forest__analytic_gaussian_parallel_shards | 9.686656671664169 |
+| random_forest__exponential_majority_parallel_shards | 10.134932533733132 |
+| random_forest__laplace_parallel_shards_25 | 9.038980509745128 |
+| softmax__analytic_gaussian | 8.150674662668665 |
+| softmax__dp_sgd | 8.938530734632684 |
+| softmax__dp_sgd_clip2_lam0003 | 4.757871064467766 |
+| softmax__dp_sgd_clip2_lamrule | 4.91904047976012 |
+| softmax__dp_sgd_clip2_reg003 | 6.4122938530734634 |
+| softmax__dp_sgd_steps100 | 8.353073463268366 |
 
 ### regret_by_epsilon.csv
 
@@ -24574,7 +24574,7 @@ Softmax & média dos gradientes recortados, a cada passo & perturbação de grad
     "bootstrap_seed": 20261111,
     "secondary_test": "paired family sign-flip, two-sided, 50000 draws; Holm across exactly four",
     "selector_recommendations_public_only": true,
-    "recommendation_frequency": "{('rf12', 'categorical_naive_bayes__laplace_histograms'): 0.9375, ('rf12', 'softmax__dp_sgd_clip2_reg003'): 0.0625, ('gbm13', 'categorical_naive_bayes__laplace_histograms_b8u'): 1.0, ('gbm13_1', 'categorical_naive_bayes__laplace_histograms_b8u'): 0.5, ('gbm13_1', 'softmax__dp_sgd_clip2_lamrule'): 0.4375, ('gbm13_1', 'softmax__dp_sgd_clip2_lam0003'): 0.0625}"
+    "recommendation_frequency": "{('rf12', 'categorical_naive_bayes__laplace_histograms'): 0.9375, ('rf12', 'softmax__dp_sgd_clip2_reg003'): 0.0625, ('gbm13', 'categorical_naive_bayes__laplace_histograms_b8u'): 1.0, ('gbm15', 'categorical_naive_bayes__laplace_histograms_b8u'): 0.5, ('gbm15', 'softmax__dp_sgd_clip2_lamrule'): 0.4375, ('gbm15', 'softmax__dp_sgd_clip2_lam0003'): 0.0625}"
   },
   "exploratory_41": {
     "exploratory": true,
@@ -24664,7 +24664,7 @@ Softmax & média dos gradientes recortados, a cada passo & perturbação de grad
     "bootstrap_seed": 20261111,
     "secondary_test": "paired family sign-flip, two-sided, 50000 draws; Holm across exactly four",
     "selector_recommendations_public_only": true,
-    "recommendation_frequency": "{('rf12', 'categorical_naive_bayes__laplace_histograms'): 0.7835365853658537, ('rf12', 'softmax__dp_sgd_clip2_reg003'): 0.125, ('rf12', 'softmax__dp_sgd'): 0.057926829268292686, ('rf12', 'softmax__dp_sgd_steps100'): 0.03353658536585366, ('gbm13', 'categorical_naive_bayes__laplace_histograms_b8u'): 0.875, ('gbm13', 'softmax__dp_sgd_clip2_reg003'): 0.11585365853658537, ('gbm13', 'categorical_naive_bayes__laplace_histograms'): 0.003048780487804878, ('gbm13', 'softmax__analytic_gaussian'): 0.003048780487804878, ('gbm13', 'softmax__dp_sgd'): 0.003048780487804878, ('gbm13_1', 'categorical_naive_bayes__laplace_histograms_b8u'): 0.8658536585365854, ('gbm13_1', 'softmax__dp_sgd_clip2_reg003'): 0.0701219512195122, ('gbm13_1', 'softmax__dp_sgd_clip2_lamrule'): 0.036585365853658534, ('gbm13_1', 'categorical_naive_bayes__laplace_histograms'): 0.012195121951219513, ('gbm13_1', 'softmax__dp_sgd_clip2_lam0003'): 0.012195121951219513, ('gbm13_1', 'softmax__dp_sgd_steps100'): 0.003048780487804878}"
+    "recommendation_frequency": "{('rf12', 'categorical_naive_bayes__laplace_histograms'): 0.7835365853658537, ('rf12', 'softmax__dp_sgd_clip2_reg003'): 0.125, ('rf12', 'softmax__dp_sgd'): 0.057926829268292686, ('rf12', 'softmax__dp_sgd_steps100'): 0.03353658536585366, ('gbm13', 'categorical_naive_bayes__laplace_histograms_b8u'): 0.875, ('gbm13', 'softmax__dp_sgd_clip2_reg003'): 0.11585365853658537, ('gbm13', 'categorical_naive_bayes__laplace_histograms'): 0.003048780487804878, ('gbm13', 'softmax__analytic_gaussian'): 0.003048780487804878, ('gbm13', 'softmax__dp_sgd'): 0.003048780487804878, ('gbm15', 'categorical_naive_bayes__laplace_histograms_b8u'): 0.8658536585365854, ('gbm15', 'softmax__dp_sgd_clip2_reg003'): 0.0701219512195122, ('gbm15', 'softmax__dp_sgd_clip2_lamrule'): 0.036585365853658534, ('gbm15', 'categorical_naive_bayes__laplace_histograms'): 0.012195121951219513, ('gbm15', 'softmax__dp_sgd_clip2_lam0003'): 0.012195121951219513, ('gbm15', 'softmax__dp_sgd_steps100'): 0.003048780487804878}"
   }
 }
 
