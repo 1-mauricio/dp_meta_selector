@@ -7,5 +7,12 @@ __pycache__/
 .env
 *.zip
 *.joblib
+!results/holdout-openml/models/*.joblib
 *.parquet
 *.log
+results/portfolio-984-sgd/conditions_15.csv
+*.egg-info/
+results/dissertation/*.done
+results/dissertation/cache/
+results/portfolio-984-current-slim/conditions.csv
+results/dissertation/learning_fold*.log
