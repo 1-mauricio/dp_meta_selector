@@ -24,7 +24,7 @@ Date: Tue, 15 N",1,active,ARFF,37.0,3.0,20.0,2.0,17.0,57.0,56.0,326.0,8.0,9.0
 8,liver-disorders,1,"**Author**: BUPA Medical Research Ltd. Donor: Richard S. Forsyth   
 **Source**: [UCI](https://archive.ics.uci.edu/ml/datasets/Liver+Disorders) - 5/15/1990  
 **P",1,active,ARFF,,,,0.0,6.0,345.0,0.0,0.0,6.0,0.0
-9,autos,1,"**Author**: Jeffrey C. Schlimmer (Jeffrey.Schlimmer@a.gp.cs.cmu.edu)   
+9,autos,1,"**Author**: Jeffrey C. Schlimmer ([e-mail removido])   
 **Source**: [UCI](https://archive.ics.uci.edu/ml/datasets/Automobile) - 1987  
 **Please",1,active,ARFF,67.0,22.0,3.0,6.0,26.0,205.0,46.0,59.0,15.0,11.0
 10,lymph,1,"**Author**:   
@@ -56,14 +56,14 @@ Citation Request:
 **Source**: [UCI](https://archive.ics.uci.edu/ml/datasets/Multipl",1,active,ARFF,200.0,10.0,200.0,10.0,241.0,2000.0,0.0,0.0,0.0,241.0
 22,mfeat-zernike,1,"**Author**: Robert P.W. Duin, Department of Applied Physics, Delft University of Technology  
 **Source**: [UCI](https://archive.ics.uci.edu/ml/datasets/Multipl",1,active,ARFF,200.0,10.0,200.0,10.0,48.0,2000.0,0.0,0.0,47.0,1.0
-23,cmc,1,"**Author**: [Tjen-Sien Lim](limt@stat.wisc.edu) 
+23,cmc,1,"**Author**: [Tjen-Sien Lim]([e-mail removido]) 
 **Source**: [As obtained from UCI](https://archive.ics.uci.edu/ml/datasets/Contraceptive+Method+Choice)
 **Ple",1,active,ARFF,629.0,4.0,333.0,3.0,10.0,1473.0,0.0,0.0,2.0,8.0
-24,mushroom,1,"**Author**: [Jeff Schlimmer](Jeffrey.Schlimmer@a.gp.cs.cmu.edu)  
+24,mushroom,1,"**Author**: [Jeff Schlimmer]([e-mail removido])  
 **Source**: [UCI](https://archive.ics.uci.edu/ml/datasets/mushroom) - 1981     
 **Please cit",1,active,ARFF,4208.0,12.0,3916.0,2.0,23.0,8124.0,2480.0,2480.0,0.0,23.0
 25,colic,1,"**Author**: Mary McLeish & Matt Cecile, University of Guelph  
-Donor: Will Taylor (taylor@pluto.arc.nasa.gov)   
+Donor: Will Taylor ([e-mail removido])   
 **Source**: [UCI](https://archive.ics.uci.edu/m",1,active,ARFF,232.0,63.0,136.0,2.0,27.0,368.0,361.0,1927.0,7.0,20.0
 26,nursery,1,"**Author**:   
 **Source**: Unknown -   
@@ -74,7 +74,7 @@ Donor: Will Taylor (taylor@pluto.arc.nasa.gov)
  2. Sources:
     (a) Creator: Vladislav Rajkovic et al. (13 experts)",1,active,ARFF,4320.0,5.0,2.0,5.0,9.0,12960.0,0.0,0.0,0.0,9.0
 27,colic,2,"**Author**: Mary McLeish & Matt Cecile, University of Guelph
-Donor: Will Taylor (taylor@pluto.arc.nasa.gov)   
+Donor: Will Taylor ([e-mail removido])   
 **Source**: [UCI](https://archive.ics.uci.edu/ml/",1,active,ARFF,232.0,6.0,136.0,2.0,23.0,368.0,361.0,1927.0,7.0,16.0
 28,optdigits,1,"**Author**: E. Alpaydin, C. Kaynak  
 **Source**: [UCI](http://archive.ics.uci.edu/ml/datasets/optical+recognition+of+handwritten+digits)  
@@ -112,7 +112,7 @@ Donor: Will Taylor (taylor@pluto.arc.nasa.gov)
 36,segment,1,"**Author**: University of Massachusetts Vision Group, Carla Brodley  
 **Source**: [UCI](http://archive.ics.uci.edu/ml/datasets/image+segmentation) - 1990  
 **",1,active,ARFF,330.0,7.0,330.0,7.0,20.0,2310.0,0.0,0.0,19.0,1.0
-37,diabetes,1,"**Author**: [Vincent Sigillito](vgs@aplcen.apl.jhu.edu)  
+37,diabetes,1,"**Author**: [Vincent Sigillito]([e-mail removido])  
 
 **Source**: [Obtained from UCI](https://archive.ics.uci.edu/ml/datasets/pima+indians+diabetes) 
 
@@ -418,7 +418,7 @@ Data from StatLib (ftp stat.cmu.edu/datasets)
  
  Data from an experiment on the affects",1,active,ARFF,,,,0.0,7.0,40.0,0.0,0.0,7.0,0.0
 194,cleveland,1,"**Author**: Andras Janosi, M.D.  
-Donor: David W. Aha (aha@ics.uci.edu)  
+Donor: David W. Aha ([e-mail removido])  
 **Source**: [UCI](https://archive.ics.uci.edu/ml/datasets/Heart+Disease) - July 1988",1,active,ARFF,,4.0,,0.0,14.0,303.0,6.0,6.0,7.0,7.0
 195,auto_price,1,"**Author**:   
 **Source**: Unknown -   
@@ -439,7 +439,7 @@ This data set consists of three types of entities:
 
 The Computer Activity databases are a collection of computer systems
  activity measures. The data w",1,active,ARFF,,,,0.0,22.0,8192.0,0.0,0.0,22.0,0.0
-198,delta_elevators,1,"**Author**: Rui Camacho (rcamacho@garfield.fe.up.pt)  
+198,delta_elevators,1,"**Author**: Rui Camacho ([e-mail removido])  
 **Source**: [Regression datasets collection Luis Torgo](http://www.dcc.fc.up.pt/~ltorgo/Regression/DataSe",1,active,ARFF,,,,0.0,7.0,9517.0,0.0,0.0,7.0,0.0
 199,fruitfly,1,"**Author**:   
 **Source**: Unknown -   
@@ -720,8 +720,8 @@ This data set addresses a control problem, namely flying a F16 ai",167,active,AR
 **Please cite**: P. va",94,active,ARFF,,,,0.0,86.0,9822.0,0.0,0.0,86.0,0.0
 299,libras_move,1,"**Author**: Daniel Baptista Dias, Sarajane Marques Peres, Helton Hideraldo Biscaro  
 University of Sao Paulo, School of Art, Sciences and Humanities, Sao Paulo,",94,active,ARFF,,,,0.0,91.0,360.0,0.0,0.0,91.0,0.0
-300,isolet,1,"**Author**: Ron Cole and Mark Fanty (cole@cse.ogi.edu, fanty@cse.ogi.edu)  
-**Donor**: Tom Dietterich (tgd@cs.orst.edu)  
+300,isolet,1,"**Author**: Ron Cole and Mark Fanty ([e-mail removido], [e-mail removido])  
+**Donor**: Tom Dietterich ([e-mail removido])  
 **Source**: [UCI](https://archive.ic",94,active,ARFF,300.0,26.0,298.0,26.0,618.0,7797.0,0.0,0.0,617.0,1.0
 301,ozone_level,1,"**Author**:   
 **Source**: Unknown -   
@@ -732,7 +732,7 @@ University of Sao Paulo, School of Art, Sciences and Humanities, Sao Paulo,",94,
 Kun Zhang
 zhang.kun05 '@' gmail.com
 Department of Comput",94,active,ARFF,,1688.0,,0.0,73.0,2536.0,0.0,0.0,1.0,72.0
-307,vowel,2,"**Author**: Peter Turney (peter@ai.iit.nrc.ca)   
+307,vowel,2,"**Author**: Peter Turney ([e-mail removido])   
 **Source**: [UCI](https://archive.ics.uci.edu/ml/machine-learning-databases/undocumented/connectionist-bench/",2,active,ARFF,90.0,15.0,90.0,11.0,13.0,990.0,0.0,0.0,10.0,3.0
 308,puma32H,1,"**Author**:   
   
@@ -896,34 +896,34 @@ Internet Usage Data
  Abstract
  
     This data contain",2,active,ARFF,2878.0,10108.0,6.0,46.0,72.0,10108.0,2699.0,2699.0,0.0,72.0
-373,UNIX_user_data,1,"**Author**: Terran Lane (terran@ecn.purdue.edu)   
+373,UNIX_user_data,1,"**Author**: Terran Lane ([e-mail removido])   
 **Source**: [UCI](https://archive.ics.uci.edu/ml/datasets/UNIX+User+Data) - Date unknown  
 **Please cite**:",2,active,ARFF,2425.0,9.0,484.0,9.0,3.0,9100.0,0.0,0.0,1.0,1.0
-374,SyskillWebert-BioMedical,1,"**Author**: Michael Pazzani (pazzani@ics.uci.edu)  
+374,SyskillWebert-BioMedical,1,"**Author**: Michael Pazzani ([e-mail removido])  
 **Source**: [UCI](https://archive.ics.uci.edu/ml/datasets/Syskill+and+Webert+Web+Page+Ratings)- 1999  
 **Ple",2,active,ARFF,96.0,3.0,3.0,3.0,3.0,131.0,0.0,0.0,0.0,1.0
 375,JapaneseVowels,1,"**Author**: Mineichi Kudo, Jun Toyama, Masaru Shimbo    
 **Source**: [UCI](https://archive.ics.uci.edu/ml/datasets/Japanese+Vowels)    
 **Please cite**:",2,active,ARFF,1614.0,9.0,782.0,9.0,15.0,9961.0,0.0,0.0,14.0,1.0
-376,SyskillWebert-Sheep,1,"**Author**: Michael Pazzani (pazzani@ics.uci.edu)  
+376,SyskillWebert-Sheep,1,"**Author**: Michael Pazzani ([e-mail removido])  
 **Source**: [UCI](https://archive.ics.uci.edu/ml/datasets/Syskill+and+Webert+Web+Page+Ratings)- 1999  
 **Ple",2,active,ARFF,51.0,2.0,14.0,2.0,3.0,65.0,0.0,0.0,0.0,1.0
-377,synthetic_control,1,"**Author**: Dr Robert Alcock (rob@skyblue.csd.auth.gr)  
+377,synthetic_control,1,"**Author**: Dr Robert Alcock ([e-mail removido])  
 **Source**: [UCI](https://archive.ics.uci.edu/ml/datasets/Synthetic+Control+Chart+Time+Series) - 1999",2,active,ARFF,100.0,6.0,100.0,6.0,61.0,600.0,0.0,0.0,60.0,1.0
-378,ipums_la_99-small,1,"**Author**: IPUMS (ipums@hist.umn.edu)  
-**Donor**: Stephen Bay (sbay@ics.uci.edu)  
+378,ipums_la_99-small,1,"**Author**: IPUMS ([e-mail removido])  
+**Donor**: Stephen Bay ([e-mail removido])  
 **Source**: [UCI](https://archive.ics.uci.edu/ml/datasets/IPUMS+Census+Data",2,active,ARFF,5803.0,3890.0,197.0,7.0,61.0,8844.0,8844.0,51515.0,0.0,61.0
-379,SyskillWebert-Goats,1,"**Author**: Michael Pazzani (pazzani@ics.uci.edu)  
+379,SyskillWebert-Goats,1,"**Author**: Michael Pazzani ([e-mail removido])  
 **Source**: [UCI](https://archive.ics.uci.edu/ml/datasets/Syskill+and+Webert+Web+Page+Ratings)- 1999  
 **Ple",2,active,ARFF,37.0,3.0,1.0,3.0,3.0,70.0,0.0,0.0,0.0,1.0
-380,SyskillWebert-Bands,1,"**Author**: Michael Pazzani (pazzani@ics.uci.edu)  
+380,SyskillWebert-Bands,1,"**Author**: Michael Pazzani ([e-mail removido])  
 **Source**: [UCI](https://archive.ics.uci.edu/ml/datasets/Syskill+and+Webert+Web+Page+Ratings)- 1999  
 **Ple",2,active,ARFF,39.0,3.0,7.0,3.0,3.0,61.0,0.0,0.0,0.0,1.0
-381,ipums_la_98-small,1,"**Author**: IPUMS (ipums@hist.umn.edu)  
-**Donor**: Stephen Bay (sbay@ics.uci.edu)  
+381,ipums_la_98-small,1,"**Author**: IPUMS ([e-mail removido])  
+**Donor**: Stephen Bay ([e-mail removido])  
 **Source**: [UCI](https://archive.ics.uci.edu/ml/datasets/IPUMS+Census+Data",2,active,ARFF,4802.0,3594.0,71.0,7.0,61.0,7485.0,7485.0,52048.0,0.0,61.0
-382,ipums_la_97-small,1,"**Author**: IPUMS (ipums@hist.umn.edu)  
-**Donor**: Stephen Bay (sbay@ics.uci.edu)  
+382,ipums_la_97-small,1,"**Author**: IPUMS ([e-mail removido])  
+**Donor**: Stephen Bay ([e-mail removido])  
 **Source**: [UCI](https://archive.ics.uci.edu/ml/datasets/IPUMS+Census+Data",2,active,ARFF,1938.0,488.0,258.0,8.0,61.0,7019.0,7019.0,48089.0,0.0,61.0
 383,tr45.wc,1,,2,active,Sparse_ARFF,160.0,10.0,14.0,10.0,8262.0,690.0,0.0,0.0,8261.0,1.0
 384,tr21.wc,1,,2,active,Sparse_ARFF,231.0,6.0,4.0,6.0,7903.0,336.0,0.0,0.0,7902.0,1.0
@@ -1362,12 +1362,12 @@ Monozygotic twins share numerous physi",2,active,ARFF,,10.0,,0.0,9.0,20.0,0.0,0.
 **Please cite**:   
 
 analcatdata    A collection of data sets used in the book ""Analyzing Categorical Data,""",2,active,ARFF,,6.0,,0.0,5.0,48.0,0.0,0.0,1.0,4.0
-486,papir_1,1,"**Author**: Magne Aldrin (magne.aldrin@nr.no)  
+486,papir_1,1,"**Author**: Magne Aldrin ([e-mail removido])  
 **Source**: [StatLib](http://lib.stat.cmu.edu/datasets/) - April 14. 1999  
 **Please cite**:   
 
 One of two mult",2,active,ARFF,,3.0,,0.0,22.0,30.0,1.0,13.0,13.0,9.0
-487,papir_2,1,"**Author**: Magne Aldrin (magne.aldrin@nr.no)  
+487,papir_2,1,"**Author**: Magne Aldrin ([e-mail removido])  
 **Source**: [StatLib](http://lib.stat.cmu.edu/datasets/) - April 14. 1999  
 **Please cite**:   
 
@@ -1378,7 +1378,7 @@ One of two mult",2,active,ARFF,,,,0.0,41.0,30.0,0.0,0.0,41.0,0.0
 
 The AAUP dataset for the ASA Statistical Graphics Section's 1995
 Data Analysis Expositi",2,active,ARFF,617.0,52.0,1.0,4.0,15.0,1161.0,87.0,256.0,13.0,2.0
-490,hip,1,"**Author**: cc@maths.bath.ac.uk  
+490,hip,1,"**Author**: [e-mail removido]  
 **Source**: [StatLib](http://lib.stat.cmu.edu/datasets/) - Date unknown  
 **Please cite**:   
 
@@ -1388,7 +1388,7 @@ This is the hip measurement dat",2,active,ARFF,,,,,8.0,54.0,30.0,120.0,8.0,0.0
 **Please cite**:   
 
 analcatdata    A collection of data sets used in the book ""Analyzing Categorical Data,""",2,active,ARFF,,2.0,,0.0,6.0,92.0,17.0,26.0,5.0,1.0
-492,newton_hema,1,"**Author**: Michael Newton (newton@stat.wisc.edu)  
+492,newton_hema,1,"**Author**: Michael Newton ([e-mail removido])  
 **Source**: [StatLib](http://lib.stat.cmu.edu/datasets/) - 11-6-93  
 **Please cite**:   
 
@@ -1679,12 +1679,12 @@ TIME S",2,active,ARFF,,,,0.0,1.0,6875.0,0.0,0.0,1.0,0.0
 
 Data for the sensory evaluation experiment in Brien, C.J. and Payne,
 R.W. (1996) Tiers,",2,active,ARFF,,6.0,,0.0,12.0,576.0,0.0,0.0,1.0,11.0
-547,no2,1,"**Author**: Magne Aldrin (magne.aldrin@nr.no)  
+547,no2,1,"**Author**: Magne Aldrin ([e-mail removido])  
 **Source**: [StatLib](http://lib.stat.cmu.edu/datasets/) - 2004  
 **Please cite**:   
 
 The data are a subsample",2,active,ARFF,,,,0.0,8.0,500.0,0.0,0.0,8.0,0.0
-549,strikes,1,"**Author**: Bruce Western (western@datacomm.iue.it)   
+549,strikes,1,"**Author**: Bruce Western ([e-mail removido])   
 **Source**: [StatLib](http://lib.stat.cmu.edu/datasets/) - 1999  
 **Please cite**:   
 
@@ -4217,7 +4217,7 @@ Donor: Arie Ben David",2,active,ARFF,,,,0.0,5.0,488.0,0.0,0.0,5.0,0.0
 **Please cite**:   
 
 Datasets from the Agnostic Learning vs. Prior Knowledge Challenge (http://www.agnos",2,active,ARFF,3430.0,39.0,1132.0,2.0,15.0,4562.0,88.0,88.0,6.0,9.0
-1038,gina_agnostic,1,"**Author**: [Isabelle Guyon](isabelle@clopinet.com)  
+1038,gina_agnostic,1,"**Author**: [Isabelle Guyon]([e-mail removido])  
 **Source**: [Agnostic Learning vs. Prior Knowledge Challenge](http://www.agnostic.inf.ethz.ch)  
 **Pleas",2,active,ARFF,1763.0,2.0,1705.0,2.0,971.0,3468.0,0.0,0.0,970.0,1.0
 1039,hiva_agnostic,1,"**Author**:   
@@ -4280,7 +4280,7 @@ This is a PR",2,active,ARFF,112.0,112.0,1.0,11.0,17.0,203.0,0.0,0.0,3.0,14.0
 
 %-*- text -*-
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%",2,active,ARFF,,5.0,,0.0,17.0,60.0,0.0,0.0,2.0,15.0
-1053,jm1,1,"**Author**: [Mike Chapman, Galaxy Global Corporation](Robert.Chapman@ivv.nasa.gov)  
+1053,jm1,1,"**Author**: [Mike Chapman, Galaxy Global Corporation]([e-mail removido])  
 **Source**: [PROMISE Repository](http://promise.site.uottawa.ca/SEReposito",2,active,ARFF,8779.0,2.0,2106.0,2.0,22.0,10885.0,5.0,25.0,21.0,1.0
 1054,mc2,1,"**Author**: Mike Chapman, NASA  
 **Source**: [tera-PROMISE](http://openscience.us/repo/defect/mccabehalsted/mc2.html) - 2004  
@@ -7173,10 +7173,10 @@ Please cite: Misty Davies. (2009). b",2,active,ARFF,,,,,11.0,4435.0,0.0,0.0,11.0
 40985,tamilnadu-electricity,3,"**Author**: K.Kalyani.    
 **Source**: [UCI](https://archive.ics.uci.edu/ml/datasets/Tamilnadu+Electricity+Board+Hourly+Readings) - 2013  
 **Please cite**:",4265,active,ARFF,2906.0,20.0,1397.0,20.0,4.0,45781.0,0.0,0.0,2.0,2.0
-40992,sylva_agnostic,2,"**Author**: [Isabelle Guyon](isabelle@clopinet.com)  
+40992,sylva_agnostic,2,"**Author**: [Isabelle Guyon]([e-mail removido])  
 **Source**: [Agnostic Learning vs. Prior Knowledge Challenge](http://www.agnostic.inf.ethz.ch)  
 **Pleas",4265,active,ARFF,,2.0,,,217.0,14395.0,0.0,0.0,40.0,177.0
-40993,ada_agnostic,2,"**Author**: [Isabelle Guyon](isabelle@clopinet.com)  
+40993,ada_agnostic,2,"**Author**: [Isabelle Guyon]([e-mail removido])  
 **Source**: [Agnostic Learning vs. Prior Knowledge Challenge](http://www.agnostic.inf.ethz.ch)  
 **Pleas",4265,active,ARFF,,2.0,,,49.0,4562.0,0.0,0.0,6.0,43.0
 40994,climate-model-simulation-crashes,4,"**Author**: D. Lucas, R. Klein, J. Tannahill, D. Ivanova, S. Brandon, D. Domyancic, Y. Zhang.  
@@ -8618,7 +8618,7 @@ Tarkan Aydin a, M. Erdem",1140,active,arff,,,,0.0,754.0,756.0,0.0,0.0,754.0,0.0
 42177,echocardiogram-uci,1,"1. Title: Echocardiogram Data
 
 2. Source Information:
-   -- Donor: Steven Salzberg (salzberg@cs.jhu.edu)
+   -- Donor: Steven Salzberg ([e-mail removido])
    -- Collector:
       -- Dr. Evlin Kinney
       -- The",1140,active,arff,57.0,,1.0,4.0,8.0,132.0,25.0,103.0,1.0,0.0
@@ -17583,7 +17583,7 @@ The dataset contains count of public bicycles rented per hour in the Seoul Bike 
 46331,autos_clean,1,"From original source:
 -----
 
-Author: Jeffrey C. Schlimmer (Jeffrey.Schlimmer@a.gp.cs.cmu.edu)
+Author: Jeffrey C. Schlimmer ([e-mail removido])
 Source: UCI - 1987
 Please cite:
 
